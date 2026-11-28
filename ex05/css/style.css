@@ -1,0 +1,59 @@
+/* Cong ty Hoa tuoi Nhan Ai */
+
+body {
+    font-family: "Times New Roman", Arial, sans-serif;
+    font-size: 16px;
+    color: #1a1a1a;
+    margin: 24px;
+}
+
+/* 1. Tieu de cong ty */
+h1 {
+    color: #C2185B;
+    font-size: 26px;
+    text-align: center;
+    margin: 0 0 22px;
+}
+
+/* 2. Luoi 2 cot: cot trai 220px, cot phai 1fr */
+.bo-cuc-2-cot {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.bo-cuc-2-cot img {
+    width: 220px;
+    display: block;
+}
+
+/* 3. Nhan tieu de muc */
+h2.nhan-muc {
+    display: inline-block;
+    background-color: #FFC0CB;
+    padding: 4px 10px;
+    font-size: 16px;
+    margin: 0 0 8px;
+}
+
+/* 4. Danh sach muc 1: dau cham hinh vuong */
+ul.ds-vuong {
+    list-style-type: square;
+    line-height: 1.9;
+    margin: 0 0 20px;
+}
+
+/* 5. Danh sach muc 2: dau cham hinh tron rong */
+ul.ds-tron {
+    list-style-type: circle;
+    line-height: 1.9;
+    margin: 0 0 20px;
+}
+
+/* 6. Dong ban quyen */
+.ban-quyen {
+    color: #0000EE;
+    text-decoration: underline;
+    text-align: center;
+}
