@@ -1,0 +1,134 @@
+* { box-sizing: border-box; }
+
+:root {
+  --vang-nhat: #FFFDE7;
+  --xam-vien: #9E9E9E;
+  --do-dam: #D40000;
+  --hong-phan: #FFD9E6;
+  --xanh-duong: #0033CC;
+  --xuan: #E9F6EC;
+  --ha: #FFF6DE;
+  --thu: #FDEBE3;
+  --dong: #E7F1FB;
+  --vang-dong: #D8C77E;
+}
+
+html {
+  scrollbar-width: thin;
+  scrollbar-color: var(--vang-dong) var(--ha);
+}
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: var(--ha); }
+::-webkit-scrollbar-thumb { background: var(--vang-dong); border-radius: 5px; }
+::-webkit-scrollbar-thumb:hover { background: #C6B155; }
+
+::selection { background: var(--hong-phan); color: var(--do-dam); }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 32px 16px;
+  font-family: "Times New Roman", Times, Georgia, serif;
+  background: linear-gradient(135deg, var(--xuan) 0%, var(--ha) 30%, var(--thu) 60%, var(--dong) 100%);
+  background-size: 300% 300%;
+}
+
+.khung-tho {
+  position: relative;
+  width: 640px;
+  max-width: 100%;
+  padding: 24px;
+  background-color: var(--vang-nhat);
+  border: 1px solid var(--xam-vien);
+  text-align: center;
+  box-shadow: 0 14px 36px rgba(96, 72, 16, 0.14);
+  transition: box-shadow 0.4s ease;
+}
+
+.khung-tho::before {
+  content: "";
+  position: absolute;
+  inset: 7px;
+  border: 1px dashed rgba(158, 158, 158, 0.45);
+  pointer-events: none;
+}
+
+.khung-tho:hover { box-shadow: 0 18px 46px rgba(96, 72, 16, 0.2); }
+
+.khung-tho h1 {
+  margin: 0 0 20px;
+  padding: 6px 0;
+  font-size: 26px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--do-dam);
+  background-color: var(--hong-phan);
+  transition: letter-spacing 0.4s ease;
+}
+
+.khung-tho h1:hover { letter-spacing: 4px; }
+
+.kho {
+  margin: 18px 0;
+  padding: 4px 8px;
+  font-size: 18px;
+  font-style: italic;
+  line-height: 1.7;
+  border-radius: 6px;
+  transition: background-color 0.35s ease;
+}
+
+.kho:hover { background-color: rgba(212, 175, 55, 0.1); }
+
+.xanh { color: var(--xanh-duong); }
+.do { color: var(--do-dam); }
+
+.khung-tho hr {
+  width: 55%;
+  height: 2px;
+  margin: 18px auto;
+  border: none;
+  border-radius: 2px;
+  background-color: var(--xanh-duong);
+}
+
+@media (max-width: 360px) {
+  .kho { font-size: 16px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  body { animation: doi-mua 26s ease-in-out infinite; }
+  .khung-tho { animation: hien-khung 0.7s ease-out both; }
+  .khung-tho h1, .kho, .khung-tho hr { animation: hien-dong 0.8s ease-out both; }
+  .khung-tho h1 { animation-delay: 0.15s; }
+  .kho:nth-of-type(1) { animation-delay: 0.35s; }
+  .khung-tho hr:nth-of-type(1) { animation-delay: 0.5s; }
+  .kho:nth-of-type(2) { animation-delay: 0.65s; }
+  .khung-tho hr:nth-of-type(2) { animation-delay: 0.8s; }
+  .kho:nth-of-type(3) { animation-delay: 0.95s; }
+}
+
+@keyframes doi-mua {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+@keyframes hien-khung {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes hien-dong {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media print {
+  body { background: #fff; padding: 0; min-height: auto; animation: none; }
+  .khung-tho { box-shadow: none; animation: none; }
+  .khung-tho::before { display: none; }
+  .khung-tho h1, .kho, .khung-tho hr { animation: none; }
+}
