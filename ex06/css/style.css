@@ -1,0 +1,68 @@
+/* Cac mon ngon Ha Noi */
+
+body {
+    font-family: "Times New Roman", Arial, sans-serif;
+    font-size: 16px;
+    color: #1a1a1a;
+    background-color: #FAF3E0;
+    margin: 24px;
+}
+
+h1 {
+    font-size: 26px;
+    color: #E65100;
+    text-align: center;
+}
+
+/* Bo cuc 2 cot */
+.bo-cuc {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.cot-trai img {
+    width: 100%;
+    display: block;
+}
+
+/* Bang du lieu */
+table {
+    width: 100%;
+    background-color: #FFFFFF;
+    border-collapse: collapse;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+thead th {
+    background-color: #E65100;
+    color: #FFFFFF;
+    font-weight: bold;
+    padding: 9px 12px;
+    text-align: left;
+}
+
+thead th.stt {
+    width: 60px;
+    text-align: center;
+}
+
+tbody td {
+    padding: 9px 12px;
+    border-bottom: 1px solid #E0D6C2;
+    text-align: left;
+}
+
+tbody td.stt {
+    width: 60px;
+    text-align: center;
+}
+
+tbody tr:nth-child(odd) td {
+    background-color: #FFFFFF;
+}
+
+tbody tr:nth-child(even) td {
+    background-color: #FDF8EF;
+}
