@@ -14,13 +14,14 @@ body {
     margin: 0 auto;
     background-color: #FFFFFF;
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    padding-bottom: 40px;
 }
 
 /* Dai tieu de chinh */
 .khung-km header {
     background-color: #C8102E;
     color: #FFFFFF;
-    font-size: 20px;
+    font-size: 21px;
     font-weight: 700;
     padding: 14px;
     text-align: center;
@@ -30,37 +31,42 @@ body {
 .dai-phu {
     background-color: #FBE3E8;
     color: #C8102E;
+    font-size: 17px;
     font-weight: 700;
     padding: 7px;
     text-align: center;
 }
 
-/* 2 cot ngan cach bang duong ke doc */
+/* 2 cot: 2 muc khuyen mai o cot phai (tren), cach thuc nhan giai o cot trai (duoi) */
 .noi-dung {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    align-items: start;
 }
 
-.cot {
-    padding: 20px 24px 28px;
-}
-
-.cot::after {
+.khoi::after {
     content: "";
     display: block;
     clear: both;
 }
 
-.cot-trai {
-    border-right: 1px solid #C8102E;
+.khoi-chuong-trinh {
+    grid-column: 2;
+    grid-row: 1;
+    border-left: 1px solid #C8102E;
+    padding: 20px 22px 0 16px;
+}
+
+.khoi-giai-thuong {
+    grid-column: 1;
+    grid-row: 2;
+    padding: 26px 40px 0 40px;
 }
 
 /* Anh noi o goc phai tren */
 .anh-km {
     float: right;
-    width: 190px;
-    margin: 0 0 14px 18px;
+    width: 165px;
+    margin: 0 0 14px 14px;
 }
 
 .chu-de {
