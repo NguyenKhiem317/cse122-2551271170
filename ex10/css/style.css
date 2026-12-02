@@ -6,7 +6,7 @@ body {
   background: #eef2f8;
   font-family: Arial, Helvetica, sans-serif;
   font-size: 14px;
-  color: #333;
+  color: #334155;
 }
 
 /* Khung thẻ Form */
@@ -34,10 +34,9 @@ body {
 .the-form header p {
   margin: 6px 0 0;
   font-size: 13px;
-  color: #d1faf5;
+  color: rgba(255, 255, 255, .95);
 }
 
-/* Phần thân form */
 .noi-dung-form { padding: 24px 26px 28px; }
 
 .hang { margin-bottom: 18px; }
@@ -53,7 +52,7 @@ label {
   display: block;
   margin-bottom: 6px;
   font-weight: bold;
-  color: #0f766e;
+  color: #334155;
 }
 
 input[type="text"],
@@ -65,9 +64,9 @@ textarea {
   padding: 9px 11px;
   font-family: inherit;
   font-size: 14px;
-  color: #333;
+  color: #0f172a;
   background: #FFFFFF;
-  border: 1px solid #cbd5e1;
+  border: 1px solid #dbe3ec;
   border-radius: 6px;
 }
 
@@ -81,20 +80,23 @@ textarea:focus {
   box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15);
 }
 
-/* Hàng hộp kiểm */
+/* Hàng hộp kiểm: ô tích ở cột 2, nhãn ở cột 4 */
 .dong-hop-kiem {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
   align-items: center;
-  gap: 8px;
 }
 
 .dong-hop-kiem input[type="checkbox"] {
+  grid-column: 2;
+  justify-self: center;
   width: 15px;
   height: 15px;
-  accent-color: #0f766e;
 }
 
 .dong-hop-kiem label {
+  grid-column: 4;
   margin: 0;
   font-weight: normal;
   color: #334155;
