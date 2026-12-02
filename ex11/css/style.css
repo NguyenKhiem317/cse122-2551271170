@@ -1,0 +1,53 @@
+/* Nền trang & khung */
+body {
+  margin: 0;
+  padding: 0 0 20px;
+  background-color: #0f172a;
+  color: #e2e8f0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.thu-vien {
+  width: 1000px;
+  margin: 0 auto;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.mo-dau {
+  text-align: center;
+  color: #94a3b8;
+  margin: 0 0 28px;
+}
+
+/* Lưới 6 ảnh: 3 cột x 2 hàng */
+.luoi-anh {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+/* Khung từng ảnh */
+.luoi-anh figure {
+  margin: 0;
+  background-color: #1e293b;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Ảnh danh thắng: cao đều 170px, không méo hình */
+.luoi-anh figure img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  display: block;
+}
+
+.luoi-anh figcaption {
+  padding: 10px 12px;
+  color: #94a3b8;
+  font-size: 14px;
+}
