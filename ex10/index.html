@@ -1,1 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Liên hệ với chúng tôi</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<article class="the-form">
+  <form action="#" method="post">
+    <header>
+      <h1>Liên hệ với chúng tôi</h1>
+      <p>Vui lòng điền thông tin bên dưới, chúng tôi sẽ phản hồi trong 24 giờ.</p>
+    </header>
 
+    <div class="noi-dung-form">
+      <!-- Hàng 1 -->
+      <div class="hang dong-2-cot">
+        <div>
+          <label for="ho-ten">Họ và tên</label>
+          <input type="text" id="ho-ten" name="ho-ten" placeholder="Nguyễn Văn An">
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="an.nv@example.com">
+        </div>
+      </div>
+
+      <!-- Hàng 2 -->
+      <div class="hang dong-2-cot">
+        <div>
+          <label for="so-dien-thoai">Số điện thoại</label>
+          <input type="tel" id="so-dien-thoai" name="so-dien-thoai" placeholder="0987 654 321">
+        </div>
+        <div>
+          <label for="chu-de">Chủ đề</label>
+          <select id="chu-de" name="chu-de">
+            <option value="khoa-hoc">Hỏi về khoá học</option>
+            <option value="ky-thuat">Hỗ trợ kỹ thuật</option>
+            <option value="khac">Khác</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Hàng 3 -->
+      <div class="hang">
+        <label for="noi-dung">Nội dung</label>
+        <textarea id="noi-dung" name="noi-dung" rows="4" placeholder="Nội dung liên hệ..."></textarea>
+      </div>
+
+      <!-- Hàng 4 -->
+      <div class="hang dong-hop-kiem">
+        <input type="checkbox" id="dong-y" name="dong-y">
+        <label for="dong-y">Tôi đồng ý nhận email phản hồi.</label>
+      </div>
+
+      <!-- Hàng 5 -->
+      <div class="hang dong-nut">
+        <button type="submit" class="nut-gui">Gửi liên hệ</button>
+        <button type="reset" class="nut-lai">Nhập lại</button>
+      </div>
+    </div>
+  </form>
+</article>
+</body>
+</html>
