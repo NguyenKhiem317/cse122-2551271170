@@ -1,0 +1,79 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	padding: 24px;
+	font-family: "Segoe UI", Arial, sans-serif;
+	background: #ffffff;
+	color: #1f2937;
+}
+
+.thu-vien {
+	max-width: 900px;
+	margin: 0 auto;
+	padding: 24px;
+	border-radius: 16px;
+	background: linear-gradient(180deg, #eef4fb 0%, #ffffff 60%);
+}
+
+h1 {
+	margin: 0 0 8px;
+	font-size: 26px;
+	text-align: center;
+	color: #111827;
+}
+
+.huong-dan {
+	margin: 0 0 22px;
+	font-size: 13px;
+	text-align: center;
+	color: #6b7280;
+}
+
+.luoi-anh {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 12px;
+}
+
+.o-anh {
+	position: relative;
+	margin: 0;
+	overflow: hidden;
+	border-radius: 12px;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.20);
+}
+
+.o-anh img {
+	display: block;
+	width: 100%;
+	height: 180px;
+	object-fit: cover;
+	transition: transform 0.4s ease;
+}
+
+.o-anh:hover img {
+	transform: scale(1.1);
+}
+
+.lop-phu {
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	height: 45%;
+	padding: 0 12px 12px;
+	display: flex;
+	align-items: flex-end;
+	background: linear-gradient(to top, rgba(0, 0, 0, 0.80) 0%, rgba(0, 0, 0, 0) 100%);
+}
+
+.chu-thich {
+	font-size: 13px;
+	color: #ffffff;
+}
