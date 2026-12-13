@@ -108,3 +108,73 @@ Không cần cài đặt hay build — trang chỉ dùng HTML, CSS và JavaScrip
 ### Ảnh demo
 
 ![Giao diện bài 13](docs/ex13-demo.png)
+
+---
+
+## Bài 17 — Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation)
+
+Trang “Đăng ký tài khoản” với bốn trường nhập liệu (Họ và tên, Email, Mật khẩu,
+Xác nhận mật khẩu). Toàn bộ dữ liệu được **kiểm tra bằng JavaScript ngay trên
+trình duyệt trước khi gửi đi**: trường đạt thì ô nhập viền xanh lá kèm dòng
+“✓ Hợp lệ”, trường sai thì ô nhập chuyển viền đỏ trên nền hồng nhạt kèm dòng
+“✗ [lý do cụ thể]”. Việc kiểm tra chạy cả khi người dùng đang gõ lẫn khi bấm
+nút Đăng ký.
+
+### Cấu trúc thư mục
+
+```
+ex17/
+├── index.html      — form.the-dk: 4 cặp <label> + <input>, mỗi trường một <div class="tb">
+├── css/
+│   └── style.css   — biến CSS ở :root, khung 560px, hai trạng thái .ok / .loi, nút #c2410c
+└── js/
+    └── script.js   — bảng quy tắc kiểm tra, hàm vẽ trạng thái, sự kiện input & submit
+```
+
+### Cách chạy
+
+1. Mở trực tiếp `ex17/index.html` bằng trình duyệt, hoặc
+2. Chạy một static server rồi truy cập `http://localhost:5500/ex17/`:
+   `npx serve .` (hoặc Live Server trong VS Code).
+
+Không cần cài đặt hay build — trang chỉ dùng HTML, CSS và JavaScript thuần.
+
+### Bốn quy tắc kiểm tra
+
+| Trường | Điều kiện hợp lệ | Dòng báo lỗi khi sai |
+| --- | --- | --- |
+| Họ và tên | Không trống, tối thiểu 2 ký tự | “Họ và tên không được để trống” / “phải có ít nhất 2 ký tự” |
+| Email | Đúng định dạng, có `@` và tên miền phía sau | “Email không hợp lệ (thiếu ký tự @)” / “(thiếu tên miền)” |
+| Mật khẩu | Không trống, tối thiểu 6 ký tự | “Mật khẩu không được để trống” / “phải có ít nhất 6 ký tự” |
+| Xác nhận mật khẩu | Không trống và khớp chính xác ô Mật khẩu | “Xác nhận mật khẩu không được để trống” / “chưa khớp với mật khẩu” |
+
+Ví dụ kiểm chứng: `an.nv@tlu.edu.vn` → hợp lệ, còn `an.nv@` → báo “thiếu tên miền”.
+
+### Tính năng & kỹ thuật
+
+- **Bảng quy tắc tập trung:** object `QUY_DINH` gồm bốn khoá, mỗi khoá có hàm
+  `kiemTra(giá trị)` trả về `null` (hợp lệ) hoặc đúng một chuỗi lỗi, nên muốn đổi
+  luật chỉ sửa một chỗ và vòng lặp `for...in` tự áp dụng cho cả bốn trường.
+- **Kiểm tra khi gõ:** mỗi `<input>` nghe sự kiện `input`, vì vậy ô chuyển xanh
+  ngay khi nhập đủ ký tự và chuyển đỏ tức thì khi nhập sai, không cần bấm gì thêm.
+- **Kiểm tra khi gửi:** form bật `novalidate` để tắt kiểm tra mặc định của trình
+  duyệt, JS bắt sự kiện `submit`, gọi `preventDefault()`, duyệt cả bốn quy tắc và
+  `focus()` vào trường sai đầu tiên; chỉ khi cả bốn đều đạt mới báo thành công.
+- **Hàm vẽ trạng thái dùng chung:** `veTrangThai(mã trường, thông báo)` gỡ rồi gán
+  cặp class `ok` / `loi` cho cả `<input>` và `<div class="tb">` phía dưới, nên phần
+  hiển thị không hề có dòng `if` nào về nghiệp vụ.
+- **CSS Variables:** màu sắc đặt ở `:root` (`--xanh-ok: #16a34a`, `--do-loi: #dc2626`,
+  `--nen-loi: #fef2f2`, `--cam-nut: #c2410c`, `--vien-khung: #fed7aa`,
+  `--nen-trang: #fff7ed`) theo đúng bảng mã màu thiết kế của đề.
+- **Kích thước theo bảng thiết kế:** khung `560px` bo góc `12px` viền `#fed7aa` nằm
+  trên nền kem, ô nhập `padding: 13px 16px` bo góc `10px`, nút Đăng ký `rộng 100%`
+  bo góc `8px` chữ trắng trên nền `#c2410c`.
+- **Regex email:** `/^[^\s@]+@[^\s@.]+(\.[^\s@.]+)+$/` — bắt buộc có `@`, có nhãn
+  tên miền và ít nhất một dấu chấm phía sau, đồng thời tách riêng nhánh kiểm tra “thiếu
+  @” để thông báo sát lỗi hơn.
+
+### Ảnh demo
+
+![Giao diện bài 17](docs/ex17-demo.png)
+
+**Tác giả:** Nguyễn Hòa Khiêm — Mã sinh viên 2551271170, học phần CSE122.
