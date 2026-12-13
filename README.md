@@ -37,8 +37,8 @@ Không cần cài đặt hay build — trang chỉ dùng HTML, CSS và JavaScrip
 ### Tính năng & kỹ thuật
 
 - **Thứ tự động:** `new Date(năm, tháng - 1, ngày).getDay()` ánh xạ sang mảng
-  `TEN_THU`, nên nhập ngày nào cũng ra đúng thứ (kiểm thử: 24/12/2026 → Thứ Năm,
-  29/02/2024 → Thứ Năm).
+  `TEN_THU`, nên nhập ngày nào cũng ra đúng thứ (kiểm thử: 24/12/2026 → Thứ năm,
+  29/02/2024 → Thứ năm).
 - **Lời chào theo giờ:** `new Date().getHours()` — trước 12h “Chào buổi sáng!”,
   12h–17h “Chào buổi chiều!”, từ 18h “Chào buổi tối!”.
 - **Không tải lại trang:** form dùng `submit` + `event.preventDefault()`, chỉ ghi
