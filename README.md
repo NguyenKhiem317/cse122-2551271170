@@ -111,6 +111,55 @@ Không cần cài đặt hay build — trang chỉ dùng HTML, CSS và JavaScrip
 
 ---
 
+## Bài 14 — 6 kỳ quan thiên nhiên Việt Nam
+
+Trang chuyên đề giới thiệu sáu kỳ quan thiên nhiên tiêu biểu của Việt Nam: Vịnh Hạ
+Long, Hang Sơn Đoòng, Thác Bản Giốc, Fansipan, Đồng bằng sông Cửu Long và Động
+Phong Nha. Mỗi kỳ quan là một thẻ `article` gồm ảnh, tiêu đề đánh số và đoạn mô tả,
+bố cục theo lưới 3 cột × 2 hàng đúng đặc tả giao diện của đề.
+
+### Cấu trúc thư mục
+
+```
+ex14/
+├── index.html      — header, đoạn dẫn nhập, lưới 6 thẻ kỳ quan
+├── css/
+│   └── style.css   — bảng màu xanh lá, lưới grid, khung thẻ bo góc 8px
+└── js/
+    └── script.js   — đánh số thẻ, chọn thẻ bằng click, bỏ chọn bằng phím Esc
+```
+
+### Cách chạy
+
+1. Mở trực tiếp `ex14/index.html` bằng trình duyệt, hoặc
+2. Chạy một static server rồi truy cập `http://localhost:5500/ex14/`:
+   `npx serve .` (hoặc Live Server trong VS Code).
+
+Không cần cài đặt hay build — trang chỉ dùng HTML, CSS và JavaScript thuần.
+
+### Tính năng & kỹ thuật
+
+- **Dải tiêu đề:** `<header>` nền `#2E7D32`, chữ vàng `#FFEB3B`, `text-align:center`,
+  `padding:18px`.
+- **Đoạn dẫn nhập:** `.dan-nhap` chữ `#1b5e20`, `font-style:italic`, `padding:14px 24px`,
+  `border-bottom:1px solid #e0e6df` để ngăn cách với lưới.
+- **Lưới 3 × 2:** `.luoi-ky-quan` dùng `display:grid`,
+  `grid-template-columns:repeat(3, 1fr)`, `gap:18px`, `padding:20px 24px`.
+- **Thẻ kỳ quan:** `.the` viền `1px solid #e0e6df`, bo góc `8px`; ảnh `height:150px`,
+  `object-fit:cover` và `border-bottom:3px solid #2E7D32` tách khỏi phần chữ.
+- **Ảnh nét:** sáu ảnh thật (Wikimedia Commons) được cắt tỉ lệ 768×396, phóng lại bằng
+  `lanczos` rồi `unsharp=5:5:1.2` để không bị mờ khi browser upscale trong ô 150px.
+- **Nhúng ảnh base64:** cấu trúc nộp của bài không có thư mục `images/`, nên ảnh được
+  nhúng thẳng vào `index.html` dưới dạng `data:image/jpeg;base64,…`.
+- **JavaScript:** gán `data-stt` cho từng thẻ, click để tô thẻ đang chọn
+  (`.duoc-chon` — viền `box-shadow` xanh lá, `transition` mượt), phím `Esc` bỏ chọn.
+
+### Ảnh demo
+
+![Giao diện bài 14](docs/ex14-demo.png)
+
+---
+
 ## Bài 15 — Máy tính bỏ túi (Calculator)
 
 Trang mô phỏng một chiếc máy tính bỏ túi thật: màn hình hai dòng nền xanh rêu tối
@@ -170,3 +219,133 @@ Không cần cài đặt hay build — trang chỉ dùng HTML, CSS và JavaScrip
 ### Ảnh demo
 
 ![Giao diện bài 15](docs/ex15-demo.png)
+
+---
+
+## Bài 16 — Ứng dụng Quản lý danh sách việc cần làm (To-do List)
+
+Trang quản lý công việc dạng one-page: nhập tên việc rồi thêm vào danh sách, bấm
+vào dòng để đổi trạng thái hoàn thành, bấm “Xoá” để loại bỏ, và dòng thống kê ở
+chân trang luôn tự cập nhật số việc còn lại. Toàn bộ thao tác chạy bằng
+**JavaScript thuần, không tải lại trang** và không dùng thư viện ngoài.
+
+### Cấu trúc thư mục
+
+```
+ex16/
+├── index.html      — khung ứng dụng: header, thanh nhập, danh sách, chân trang
+├── css/
+│   └── style.css   — biến màu ở :root, khung 600px, trạng thái .done, nút Xoá
+└── js/
+    └── script.js   — thêm việc, toggle hoàn thành, xoá, đếm việc còn lại
+```
+
+### Cách chạy
+
+1. Mở trực tiếp `ex16/index.html` bằng trình duyệt, hoặc
+2. Chạy một static server rồi truy cập `http://localhost:5500/ex16/`:
+   `npx serve .` (hoặc Live Server trong VS Code).
+
+Không cần cài đặt hay build.
+
+### Tính năng & kỹ thuật
+
+- **Enter và nút cùng hoạt động:** ô nhập nằm trong `<form class="thanh-nhap">`,
+  nên cả hai đều bắn sự kiện `submit`; handler chỉ cần `preventDefault()` là giữ
+  được nội dung trang.
+- **Thêm việc:** hàm `themViec()` tạo `<li>` gồm `span.o-kiem` + `span.ten-viec`
+  + `button.nut-xoa` rồi `appendChild` vào `<ul>`; ô nhập được xoá trắng và
+  `focus()` lại để nhập liên tục. Chuỗi rỗng hoặc chỉ có dấu cách bị bỏ qua.
+- **An toàn dữ liệu nhập:** tên việc gán bằng `textContent` (không phải
+  `innerHTML`), nên gõ `<img src=x onerror=...>` chỉ hiện ra đúng như chữ.
+- **Toggle bằng event delegation:** một listener `click` duy nhất trên `<ul>` dùng
+  `e.target.closest("li")` rồi `classList.toggle("done")` — vì vậy những việc thêm
+  sau này không cần gán sự kiện riêng. Bấm anywhere trên dòng hay ô vuông đều được.
+- **Xoá đúng nút:** cùng listener rẽ nhánh `closest(".nut-xoa")` → `li.remove()`,
+  nên bấm nút Xoá không làm dòng đổi trạng thái.
+- **Thống kê tự động:** `capNhatThongKe()` đếm `li:not(.done)` và ghi lại
+  `"Còn X việc chưa hoàn thành"`; hàm được gọi sau **mọi** thao tác thêm / toggle /
+  xoá và cả khi tải trang.
+- **Bảng màu theo đề:** `#6d28d9` cho header, nút Thêm và ô đã hoàn thành;
+  `#fde2e2`/`#b91c1c` cho nút Xoá; viền dưới mỗi dòng `1px dashed #ede9fe`; chữ
+  hoàn thành gạch ngang màu `#9ca3af`.
+- **Khung ứng dụng:** `width: 600px`, `border-radius: 12px`, `overflow: hidden`
+  để header tím bo góc theo khung, `box-shadow: 0 14px 34px rgba(0,0,0,0.1)`.
+- **CSS Variables:** `:root` khai báo `--tim`, `--hong-nut`, `--do-xoa`,
+  `--chu-xam`… đổi một dòng là cả trang đổi theo.
+- **Transition & responsive:** `transition` 0.2s cho ô kiểm, nút và viền input;
+  `@media (max-width: 560px)` giảm padding cho màn hẹp.
+
+### Ảnh demo
+
+![Giao diện bài 16](docs/ex16-demo.png)
+
+---
+
+## Bài 17 — Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation)
+
+Trang “Đăng ký tài khoản” với bốn trường nhập liệu (Họ và tên, Email, Mật khẩu,
+Xác nhận mật khẩu). Toàn bộ dữ liệu được **kiểm tra bằng JavaScript ngay trên
+trình duyệt trước khi gửi đi**: trường đạt thì ô nhập viền xanh lá kèm dòng
+“✓ Hợp lệ”, trường sai thì ô nhập chuyển viền đỏ trên nền hồng nhạt kèm dòng
+“✗ [lý do cụ thể]”. Việc kiểm tra chạy cả khi người dùng đang gõ lẫn khi bấm
+nút Đăng ký.
+
+### Cấu trúc thư mục
+
+```
+ex17/
+├── index.html      — form.the-dk: 4 cặp <label> + <input>, mỗi trường một <div class="tb">
+├── css/
+│   └── style.css   — biến CSS ở :root, khung 560px, hai trạng thái .ok / .loi, nút #c2410c
+└── js/
+    └── script.js   — bảng quy tắc kiểm tra, hàm vẽ trạng thái, sự kiện input & submit
+```
+
+### Cách chạy
+
+1. Mở trực tiếp `ex17/index.html` bằng trình duyệt, hoặc
+2. Chạy một static server rồi truy cập `http://localhost:5500/ex17/`:
+   `npx serve .` (hoặc Live Server trong VS Code).
+
+Không cần cài đặt hay build — trang chỉ dùng HTML, CSS và JavaScript thuần.
+
+### Bốn quy tắc kiểm tra
+
+| Trường | Điều kiện hợp lệ | Dòng báo lỗi khi sai |
+| --- | --- | --- |
+| Họ và tên | Không trống, tối thiểu 2 ký tự | “Họ và tên không được để trống” / “phải có ít nhất 2 ký tự” |
+| Email | Đúng định dạng, có `@` và tên miền phía sau | “Email không hợp lệ (thiếu ký tự @)” / “(thiếu tên miền)” |
+| Mật khẩu | Không trống, tối thiểu 6 ký tự | “Mật khẩu không được để trống” / “phải có ít nhất 6 ký tự” |
+| Xác nhận mật khẩu | Không trống và khớp chính xác ô Mật khẩu | “Xác nhận mật khẩu không được để trống” / “chưa khớp với mật khẩu” |
+
+Ví dụ kiểm chứng: `an.nv@tlu.edu.vn` → hợp lệ, còn `an.nv@` → báo “thiếu tên miền”.
+
+### Tính năng & kỹ thuật
+
+- **Bảng quy tắc tập trung:** object `QUY_DINH` gồm bốn khoá, mỗi khoá có hàm
+  `kiemTra(giá trị)` trả về `null` (hợp lệ) hoặc đúng một chuỗi lỗi, nên muốn đổi
+  luật chỉ sửa một chỗ và vòng lặp `for...in` tự áp dụng cho cả bốn trường.
+- **Kiểm tra khi gõ:** mỗi `<input>` nghe sự kiện `input`, vì vậy ô chuyển xanh
+  ngay khi nhập đủ ký tự và chuyển đỏ tức thì khi nhập sai, không cần bấm gì thêm.
+- **Kiểm tra khi gửi:** form bật `novalidate` để tắt kiểm tra mặc định của trình
+  duyệt, JS bắt sự kiện `submit`, gọi `preventDefault()`, duyệt cả bốn quy tắc và
+  `focus()` vào trường sai đầu tiên; chỉ khi cả bốn đều đạt mới báo thành công.
+- **Hàm vẽ trạng thái dùng chung:** `veTrangThai(mã trường, thông báo)` gỡ rồi gán
+  cặp class `ok` / `loi` cho cả `<input>` và `<div class="tb">` phía dưới, nên phần
+  hiển thị không hề có dòng `if` nào về nghiệp vụ.
+- **CSS Variables:** màu sắc đặt ở `:root` (`--xanh-ok: #16a34a`, `--do-loi: #dc2626`,
+  `--nen-loi: #fef2f2`, `--cam-nut: #c2410c`, `--vien-khung: #fed7aa`,
+  `--nen-trang: #fff7ed`) theo đúng bảng mã màu thiết kế của đề.
+- **Kích thước theo bảng thiết kế:** khung `560px` bo góc `12px` viền `#fed7aa` nằm
+  trên nền kem, ô nhập `padding: 13px 16px` bo góc `10px`, nút Đăng ký `rộng 100%`
+  bo góc `8px` chữ trắng trên nền `#c2410c`.
+- **Regex email:** `/^[^\s@]+@[^\s@.]+(\.[^\s@.]+)+$/` — bắt buộc có `@`, có nhãn
+  tên miền và ít nhất một dấu chấm phía sau, đồng thời tách riêng nhánh kiểm tra “thiếu
+  @” để thông báo sát lỗi hơn.
+
+### Ảnh demo
+
+![Giao diện bài 17](docs/ex17-demo.png)
+
+**Tác giả:** Nguyễn Hòa Khiêm — Mã sinh viên 2551271170, học phần CSE122.
