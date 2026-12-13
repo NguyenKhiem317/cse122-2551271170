@@ -1,0 +1,114 @@
+/* ===== 1. Nen trang & khung chinh ===== */
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 28px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Segoe UI", "Roboto", "Arial", sans-serif;
+    background: #EEE6D8 url("data:image/gif;base64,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") repeat;
+    background-size: 96px 96px;
+}
+
+.khung-bai {
+    width: 420px;
+    flex-shrink: 0;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.94);
+    border-radius: 10px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+}
+
+/* ===== 2. To lich bloc ===== */
+.to-lich {
+    padding: 14px 0 16px;
+    border: 1px solid #ccc;
+    background: #FFFFFF;
+    text-align: center;
+}
+
+.to-lich .nam {
+    color: #C62828;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.to-lich .thang {
+    color: #1565C0;
+    font-size: 18px;
+    margin-top: 2px;
+}
+
+.to-lich .ngay {
+    color: #C62828;
+    font-size: 52px;
+    font-weight: bold;
+    line-height: 1.15;
+}
+
+.to-lich .thu {
+    color: #1565C0;
+    font-size: 18px;
+}
+
+/* ===== 3. Dong loi chao ===== */
+.chao {
+    margin: 16px 0;
+    color: #C62828;
+    font-size: 17px;
+    font-style: italic;
+    text-align: center;
+}
+
+/* ===== 4. Bieu mau tra cuu ===== */
+#form-lich {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 14px 12px;
+    border: 2px solid #1565C0;
+    border-radius: 8px;
+    background: #FFFFFF;
+}
+
+.o-nhap {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 13px;
+    color: #1565C0;
+}
+
+.o-nhap input {
+    width: 62px;
+    padding: 6px 8px;
+    font-size: 15px;
+    text-align: center;
+    color: #222;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.o-nhap input:focus {
+    outline: none;
+    border-color: #1565C0;
+    box-shadow: 0 0 0 2px rgba(21, 101, 192, 0.18);
+}
+
+#nut-in {
+    padding: 8px 18px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #FFFFFF;
+    background: #1565C0;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#nut-in:hover {
+    background: #0D47A1;
+}
