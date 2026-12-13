@@ -57,6 +57,60 @@ Không cần cài đặt hay build — trang chỉ dùng HTML, CSS và JavaScrip
 
 ---
 
+## Bài 13 — Đồng hồ điện tử (digital clock)
+
+Trang hiển thị giờ hiện thực theo định dạng `hh:mm:ss`: sáu chữ số không vẽ bằng
+font chữ mà dựng hoàn toàn bằng **ảnh GIF** (`images/00.gif` … `images/09.gif`),
+hai dấu hai chấm `haicham.gif` ngăn cách giờ–phút–giây và **nhấp nháy** mỗi giây,
+bên dưới là lời chào tự đổi theo giờ thực tế của máy tính.
+
+### Cấu trúc thư mục
+
+```
+ex13/
+├── index.html      — khung đồng hồ đen, 6 thẻ <img> chữ số, 2 thẻ <img> hai chấm
+├── css/
+│   └── style.css   — biến CSS ở :root, nền #000000, keyframes nhấp nháy, card lời chào
+├── js/
+│   └── script.js   — Date(), setInterval 1s, đổi src của 6 ảnh, sinh lời chào
+└── images/
+    ├── 00.gif … 09.gif — mười tấm số LED bảy đoạn màu xanh trên nền đen
+    └── haicham.gif     — dấu hai chấm dùng chung cho cả hai vị trí
+```
+
+### Cách chạy
+
+1. Mở trực tiếp `ex13/index.html` bằng trình duyệt, hoặc
+2. Chạy một static server rồi truy cập `http://localhost:5500/ex13/`:
+   `npx serve .` (hoặc Live Server trong VS Code).
+
+Không cần cài đặt hay build — trang chỉ dùng HTML, CSS và JavaScript thuần.
+
+### Tính năng & kỹ thuật
+
+- **Đồng hồ chạy thật:** `setInterval(capNhatDongHo, 1000)` — hàm cập nhật được
+  gọi ngay khi tải trang rồi lặp mỗi giây, nên giờ luôn khớp `new Date()` của máy.
+- **Chữ số bằng ảnh, không bằng text:** giờ / phút / giây đi qua `haiChu()` để luôn
+  có hai ký tự, sau đó ghép `"images/0" + chuSo + ".gif"`; số `5` thành `05.gif`.
+- **Dấu hai chấm nhấp nháy:** `@keyframes nhap-nhay` đổi opacity từ `1` xuống
+  `0.08` tại mốc 50%, phối hợp `animation: nhap-nhay 1s steps(1, end) infinite`
+  để đốm sáng bật/tắt dứt khoát như LED thay vì mờ dần.
+- **Biến CSS:** màu và kích thước đặt tập trung ở `:root` (`--nen-dong-ho:
+  #000000`, `--xanh-led`, `--do-loi-chao`, `--kich-thuoc-so: 96px`), sửa một chỗ
+  là cả khung lẫn hàng số đổi theo.
+- **Lời chào theo giờ:** trước 12h “Chào buổi sáng!”, 12h–17h “Chào buổi chiều!”,
+  từ 18h “Chào buổi tối!” — chụp demo lúc 23:10 nên trang ra “Chào buổi tối!”.
+- **Ảnh GIF:** bộ mười chữ số và dấu hai chấm sinh bằng AI theo dáng LED bảy đoạn
+  trên nền đen, cắt và chuẩn hoá về cùng chiều cao 140px nên sáu ô thẳng hàng.
+- **Responsive:** `@media (max-width: 560px)` hạ `--kich-thuoc-so` xuống 58px và
+  cỡ chữ lời chào xuống 38px cho màn hình hẹp.
+
+### Ảnh demo
+
+![Giao diện bài 13](docs/ex13-demo.png)
+
+---
+
 ## Bài 14 — 6 kỳ quan thiên nhiên Việt Nam
 
 Trang chuyên đề giới thiệu sáu kỳ quan thiên nhiên tiêu biểu của Việt Nam: Vịnh Hạ
