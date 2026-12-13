@@ -1,4 +1,4 @@
-const TEN_THU = ["Chủ Nhật", "Thứ Hai", "Thứ Ba", "Thứ Tư", "Thứ Năm", "Thứ Sáu", "Thứ Bảy"];
+const TEN_THU = ["Chủ nhật", "Thứ hai", "Thứ ba", "Thứ tư", "Thứ năm", "Thứ sáu", "Thứ bảy"];
 
 const namEl = document.getElementById("nam");
 const thangEl = document.getElementById("thang");
@@ -30,7 +30,7 @@ function loiChao() {
 }
 
 function veLich(ngay, thang, nam) {
-    namEl.textContent = "Năm " + nam;
+    namEl.textContent = nam;
     thangEl.textContent = "Tháng " + thang;
     ngayEl.textContent = ngay;
     thuEl.textContent = tenThu(ngay, thang, nam);
