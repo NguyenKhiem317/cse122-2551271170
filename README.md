@@ -147,8 +147,9 @@ Không cần cài đặt hay build — trang chỉ dùng HTML, CSS và JavaScrip
   `grid-template-columns:repeat(3, 1fr)`, `gap:18px`, `padding:20px 24px`.
 - **Thẻ kỳ quan:** `.the` viền `1px solid #e0e6df`, bo góc `8px`; ảnh `height:150px`,
   `object-fit:cover` và `border-bottom:3px solid #2E7D32` tách khỏi phần chữ.
-- **Ảnh nét:** sáu ảnh thật (Wikimedia Commons) được cắt tỉ lệ 768×396, phóng lại bằng
-  `lanczos` rồi `unsharp=5:5:1.2` để không bị mờ khi browser upscale trong ô 150px.
+- **Ảnh nét:** sáu ảnh lấy đúng từ bản mẫu của đề, cắt theo ô ảnh (273×136 px) rồi
+  phóng 2× bằng `lanczos` kết hợp `unsharp=5:5:1.2` (JPEG `-q:v 4`) để ô `150px` hiển thị
+  sắc nét, không vỡ hạt khi browser upscale.
 - **Nhúng ảnh base64:** cấu trúc nộp của bài không có thư mục `images/`, nên ảnh được
   nhúng thẳng vào `index.html` dưới dạng `data:image/jpeg;base64,…`.
 - **JavaScript:** gán `data-stt` cho từng thẻ, click để tô thẻ đang chọn
