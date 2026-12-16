@@ -3,6 +3,8 @@
 **Học phần:** CSE122 — UI/UX Design and Web Programming
 **Sinh viên:** Nguyễn Hòa Khiêm — **Mã sinh viên:** 2551271170
 
+[← Bài 21](../ex21/README.md) · [Mục lục](../README.md) · [Bài 23 →](../ex23/README.md)
+
 Trang demo chuyển giao diện Tối / Sáng bằng một công tắc gạt: toàn bộ màu sắc của
 trang nằm trong **CSS Variables**, nên JavaScript chỉ cần bật/tắt một class trên
 `<body>` là cả trang đổi màu, kèm chuyển màu mượt và nút gạt trượt thật.
