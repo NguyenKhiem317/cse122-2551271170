@@ -3,6 +3,8 @@
 **Học phần:** CSE122 — UI/UX Design and Web Programming
 **Sinh viên:** Nguyễn Hòa Khiêm — **Mã sinh viên:** 2551271170
 
+[← Bài 14](../ex14/README.md) · [Mục lục](../README.md) · [Bài 16 →](../ex16/README.md)
+
 Trang mô phỏng một chiếc máy tính bỏ túi: màn hình hai dòng nền xanh rêu tối hiển
 thị biểu thức đang nhập và kết quả cỡ lớn, bên dưới là bàn phím lưới 4 cột × 5 hàng
 gồm nút số, nút phép tính, nút xóa `C` và nút `=`. Biểu thức được tính theo đúng thứ
