@@ -3,6 +3,8 @@
 **Học phần:** CSE122 — UI/UX Design and Web Programming
 **Sinh viên:** Nguyễn Hòa Khiêm — **Mã sinh viên:** 2551271170
 
+[← Bài 03](../ex03/README.md) · [Mục lục](../README.md) · [Bài 05 →](../ex05/README.md)
+
 Trang giới thiệu thành phố Đà Nẵng: cầu Rồng, sông Hàn, Bà Nà Hills và bán đảo
 Sơn Trà. Đây là bài tập trình bày khối văn bản cơ bản — banner, tiêu đề phụ,
 chữ rơi và `object-fit` cho ảnh — dựng bằng luồng khối (block flow) thuần, không
