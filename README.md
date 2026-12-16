@@ -6,6 +6,39 @@
 Repo lưu toàn bộ bài tập thực hành HTML / CSS / JavaScript, mỗi bài một thư mục
 riêng (`ex01/` … `ex24/`) theo đúng cấu trúc bắt buộc của đề.
 
+Mỗi thư mục bài tập có một tệp `README.md` riêng trình bày cấu trúc, cách chạy và
+các kỹ thuật đã dùng; ảnh demo đặt ở `docs/` để thư mục bài nộp giữ đúng cây tệp mà
+đề yêu cầu.
+
+## Mục lục
+
+| Bài | Chủ đề | Kỹ thuật trọng tâm | README |
+| --- | --- | --- | --- |
+| 01 | Bốn mùa | CSS Variables, gradient, `@keyframes`, `prefers-reduced-motion` | [ex01](ex01/README.md) |
+| 02 | Hành trình Trung Hoa | `float` cho chữ chạy quanh ảnh, `text-shadow` | [ex02](ex02/README.md) |
+| 03 | Vịnh Hạ Long | `float` + `figure`, drop cap, `clamp()`, Google Fonts | [ex03](ex03/README.md) |
+| 04 | Đà Nẵng | block flow, `object-fit:cover`, `::first-letter` | [ex04](ex04/README.md) |
+| 05 | Hoa tươi Nhân Ái | Grid hai cột, `list-style-type` | [ex05](ex05/README.md) |
+| 06 | Các món ngon Hà Nội | `<table>` + `border-collapse`, zebra striping | [ex06](ex06/README.md) |
+| 07 | Khuyến mãi Double Rich | Grid đặt ô chỉ định, `float`, clearfix | [ex07](ex07/README.md) |
+| 08 | Ai? Cái gì? Ở đâu? | Flexbox, liên kết nội trang, pseudo-class | [ex08](ex08/README.md) |
+| 09 | Hồ sơ cá nhân | Grid lồng Flex, avatar tròn, pill chip | [ex09](ex09/README.md) |
+| 10 | Liên hệ với chúng tôi | Biểu mẫu, `label for`, focus ring | [ex10](ex10/README.md) |
+| 11 | Thư viện ảnh Việt Nam | `figure`/`figcaption`, `object-fit:cover` | [ex11](ex11/README.md) |
+| 12 | Tờ lịch bloc | `Date().getDay()`, `preventDefault`, data URI | [ex12](ex12/README.md) |
+| 13 | Đồng hồ điện tử | `setInterval`, đổi `src` ảnh GIF, `steps()` | [ex13](ex13/README.md) |
+| 14 | 6 kỳ quan Việt Nam | Grid 3×2, `data-*`, chọn thẻ bằng click | [ex14](ex14/README.md) |
+| 15 | Máy tính bỏ túi | Recursive descent, không dùng `eval` | [ex15](ex15/README.md) |
+| 16 | Danh sách việc cần làm | Event delegation, `textContent` chống XSS | [ex16](ex16/README.md) |
+| 17 | Kiểm tra biểu mẫu | Bảng quy tắc, `input`/`submit`, regex | [ex17](ex17/README.md) |
+| 18 | Bông điên điển | Grid `2fr 1fr`, `column-count`, drop cap | [ex18](ex18/README.md) |
+| 19 | Mũi Né | Flexbox hai cột, `text-shadow`, viền dashed | [ex19](ex19/README.md) |
+| 20 | Hiệu ứng ảnh | CSS3 `filter`/`transform`/`mask`, SVG filter | [ex20](ex20/README.md) |
+| 21 | Hệ thống bài tập | `grid-template-areas`, `::after` nối danh sách | [ex21](ex21/README.md) |
+| 22 | Chế độ Tối / Sáng | CSS Variables, `classList.toggle`, ARIA | [ex22](ex22/README.md) |
+| 23 | Thư viện ảnh hover | `scale(1.1)`, overlay gradient, không JS | [ex23](ex23/README.md) |
+| 24 | Bảng giá khoá học | Flex `stretch`, `transform` lift, media query | [ex24](ex24/README.md) |
+
 ---
 
 ## Bài 12 — Tờ lịch bloc & biểu mẫu tra cứu
