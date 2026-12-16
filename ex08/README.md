@@ -3,6 +3,8 @@
 **Học phần:** CSE122 — UI/UX Design and Web Programming
 **Sinh viên:** Nguyễn Hòa Khiêm — **Mã sinh viên:** 2551271170
 
+[← Bài 07](../ex07/README.md) · [Mục lục](../README.md) · [Bài 09 →](../ex09/README.md)
+
 Trang mô phỏng mục lục một tạp chí: cột điều hướng "Chuyên mục" bên trái và bốn
 nhóm bài viết (Tình yêu và gia đình, Sức khỏe, Ẩm thực, Âm nhạc) bên phải, mỗi bài
 gồm ảnh nhỏ, tiêu đề liên kết và tóm tắt. Bài tập về **liên kết nội trang (anchor
