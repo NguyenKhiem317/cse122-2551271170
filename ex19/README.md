@@ -3,6 +3,8 @@
 **Học phần:** CSE122 — UI/UX Design and Web Programming
 **Sinh viên:** Nguyễn Hòa Khiêm — **Mã sinh viên:** 2551271170
 
+[← Bài 18](../ex18/README.md) · [Mục lục](../README.md) · [Bài 20 →](../ex20/README.md)
+
 Trang du ký về đồi cát Mũi Né (Phan Thiết, Hòn Rơm): ảnh đồi cát dựng cột trái đúng
 300px, phần chữ cột phải với tiêu đề vàng ánh kim và đoạn văn bọc trong khung nét
 đứt. Bài tập về **Flexbox hai cột, `text-shadow` và viền `dashed`**.
