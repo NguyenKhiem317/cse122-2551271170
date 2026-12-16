@@ -3,6 +3,8 @@
 **Học phần:** CSE122 — UI/UX Design and Web Programming
 **Sinh viên:** Nguyễn Hòa Khiêm — **Mã sinh viên:** 2551271170
 
+[← Bài 10](../ex10/README.md) · [Mục lục](../README.md) · [Bài 12 →](../ex12/README.md)
+
 Bộ sưu tập 6 danh thắng tiêu biểu của Việt Nam trình bày theo lưới 3 cột × 2 hàng
 trên nền tối, mỗi ảnh là một thẻ `<figure>` kèm `<figcaption>` đánh số. Bài tập về
 **`figure` / `figcaption` và `object-fit: cover`** — ảnh gốc kích thước khác nhau
