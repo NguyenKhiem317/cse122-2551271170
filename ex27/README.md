@@ -18,9 +18,9 @@ ex27/
 ├── css/
 │   └── style.css   — .card-img-top { height:175px; object-fit:cover } và color-scheme
 └── images/
-    ├── 2-son-doong.jpg   — 605×312
-    ├── 5-mekong.jpg      — 605×312
-    └── 6-phong-nha.jpg   — 602×312
+    ├── 2-son-doong.jpg   — 1210×624
+    ├── 5-mekong.jpg      — 1210×624
+    └── 6-phong-nha.jpg   — 1204×624
 ```
 
 ## Cách chạy
@@ -49,7 +49,7 @@ Không cần cài đặt hay build — không npm, không SASS.
 | Lưới thẻ | `row g-7` | `--bs-gutter-x/y: 1.5rem` — đo được `column-gap: 24px` |
 | Cột thẻ | `col-12 sm:col-6 lg:col-4` | 1 cột dưới 576px, 2 cột từ 576px, 3 cột từ 1024px (variant `sm:`/`lg:` thay cho `.col-sm-6` của v5) |
 | Thẻ | `card h-100 shadow-sm` | Ba thẻ cao bằng nhau trong cùng một hàng, viền đổ bóng nhẹ |
-| Ảnh | `card-img-top` + CSS riêng | Cao 175px, `object-fit: cover` nên ảnh 605×312 bị cắt chứ không giãn |
+| Ảnh | `card-img-top` + CSS riêng | Cao 175px, `object-fit: cover` nên ảnh 1210×624 bị cắt chứ không giãn |
 | Thân thẻ | `card-body` | v6 đã là `display: flex; flex-direction: column` — vì thế `mt-auto` đẩy được nút xuống đáy |
 | Mô tả | `card-text fg-3` | Chữ xám mờ `--bs-fg-3` |
 | Nút chi tiết | `btn-solid theme-danger mt-auto w-100` | Nền đỏ `oklch(0.6 0.22 20)`, chữ trắng, `border-radius: 8px`, `padding: 6px 12px`, chiếm hết chiều ngang thẻ; v6 không cần lớp `.btn` và không còn `.btn-danger` |
@@ -87,7 +87,12 @@ Không cần cài đặt hay build — không npm, không SASS.
   cho accordion, `.btn-danger`, `.text-muted`, `col-sm-6`; trang chỉ dùng `btn-solid theme-*`,
   `fg-3`, `fg-danger`, `sm:col-6`, `lg:col-4`.
 - **Ảnh lấy từ bộ ảnh Việt Nam của bài 11** (`images/2-son-doong.jpg`, `5-mekong.jpg`,
-  `6-phong-nha.jpg`) để đúng tệp ảnh đề yêu cầu, không thay bằng ảnh khác.
+  `6-phong-nha.jpg`) để đúng tên tệp ảnh đề yêu cầu, không thay bằng ảnh khác.
+- **Ảnh được làm nét lại bằng ffmpeg, vẫn giữ nguyên nội dung và tên tệp:** ảnh gốc của bộ
+  bài 11 chỉ 605×312 và nén nặng nên vỡ khối JPEG, mờ khi trình duyệt thu xuống ô 296px. Chuỗi lọc
+  `scale=iw*2:ih*2:flags=lanczos` → `hqdn3d=1.5:1.5:3:3` → `unsharp=7:7:1.4:7:7:0.0` rồi xuất
+  `-q:v 2` nâng ảnh lên 1210×624, tức gấp ~4 lần ô hiển thị 296×175: trình duyệt downsampling
+  thay vì upsampling nên cạnh vách đá, thân thuyền và khối nhũ rõ hơn mà không bị viền sáng.
 
 ## Ảnh demo
 
