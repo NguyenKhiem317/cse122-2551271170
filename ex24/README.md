@@ -3,6 +3,8 @@
 **Học phần:** CSE122 — UI/UX Design and Web Programming
 **Sinh viên:** Nguyễn Hòa Khiêm — **Mã sinh viên:** 2551271170
 
+[← Bài 23](../ex23/README.md) · [Mục lục](../README.md) · [Bài 25 →](../ex25/README.md)
+
 Trang bảng giá ba gói dịch vụ — Starter (0đ), Pro (499k/tháng, gói nổi bật) và Team
 (1.2tr/tháng) — xếp thành ba thẻ cột ngang nhau. Bài tập về **Flexbox `align-items:
 stretch`**, thẻ nổi bật nâng bằng `transform` và **media query đổi trục**.
