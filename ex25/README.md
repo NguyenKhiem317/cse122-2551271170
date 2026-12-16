@@ -3,6 +3,8 @@
 **Học phần:** CSE122 — UI/UX Design and Web Programming
 **Sinh viên:** Nguyễn Hòa Khiêm — **Mã sinh viên:** 2551271170
 
+[← Bài 24](../ex24/README.md) · [Mục lục](../README.md) · [Bài 26 →](../ex26/README.md)
+
 Trang chủ giới thiệu điểm đến du lịch dựng bằng **Bootstrap 6.0.0-alpha.2** nạp qua CDN.
 Hai cái mới của v6 trong bài: vùng menu là thẻ `<dialog class="drawer">` thay cho
 `.collapse`, và lớp tiện ích đổi tên/có variant theo breakpoint viết ngay trong HTML
