@@ -3,6 +3,8 @@
 **Học phần:** CSE122 — UI/UX Design and Web Programming
 **Sinh viên:** Nguyễn Hòa Khiêm — **Mã sinh viên:** 2551271170
 
+[← Bài 15](../ex15/README.md) · [Mục lục](../README.md) · [Bài 17 →](../ex17/README.md)
+
 Ứng dụng quản lý công việc một trang: nhập tên việc rồi thêm vào danh sách, bấm vào
 dòng để đổi trạng thái hoàn thành, bấm "Xoá" để loại bỏ, và dòng thống kê ở chân
 trang luôn tự cập nhật số việc còn lại. Toàn bộ thao tác chạy bằng **JavaScript thuần
