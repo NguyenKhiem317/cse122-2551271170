@@ -3,6 +3,8 @@
 **Học phần:** CSE122 — UI/UX Design and Web Programming
 **Sinh viên:** Nguyễn Hòa Khiêm — **Mã sinh viên:** 2551271170
 
+[← Bài 01](../ex01/README.md) · [Mục lục](../README.md) · [Bài 03 →](../ex03/README.md)
+
 Trang kể chuyện một tour du lịch Trung Hoa của Công ty du lịch Hoàn Mỹ: Vạn Lý
 Trường Thành, Bắc Kinh, Thượng Hải và Hàng Châu. Bài này là bài tập về **cho chữ
 chạy quanh ảnh (`float`)** — ảnh nằm góc phải, ba đoạn văn dồn quanh nó.
