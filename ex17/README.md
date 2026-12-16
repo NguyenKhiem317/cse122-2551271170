@@ -54,7 +54,3 @@ Không cần cài đặt hay build.
 ## Ảnh demo
 
 ![Giao diện bài 17](../docs/ex17-demo.png)
-
----
-
-**Tác giả:** Nguyễn Hòa Khiêm — Mã sinh viên 2551271170, học phần CSE122.

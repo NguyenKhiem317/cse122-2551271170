@@ -99,7 +99,3 @@ Không cần cài đặt hay build — không npm, không SASS.
 ![Giao diện bài 27 trên màn hình 1280px](../docs/ex27-demo.png)
 
 ![Hộp thoại Dialog hiển thị lịch trình và giá vé](../docs/ex27-dialog.png)
-
----
-
-**Tác giả:** Nguyễn Hòa Khiêm — Mã sinh viên 2551271170, học phần CSE122.

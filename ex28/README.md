@@ -91,7 +91,3 @@ Không cần build, không npm, không SASS.
 ![Carousel Vịnh Hạ Long và tab Giới thiệu](../docs/ex28-demo.png)
 
 ![Tab Lịch trình đang mở](../docs/ex28-tabs.png)
-
----
-
-**Tác giả:** Nguyễn Hòa Khiêm — Mã sinh viên 2551271170, học phần CSE122.

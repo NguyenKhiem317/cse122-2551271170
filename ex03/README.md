@@ -57,7 +57,3 @@ không có mạng trang vẫn chạy nhưng sẽ rơi về font dự phòng.
 ## Ảnh demo
 
 ![Giao diện bài 03](../docs/ex03-demo.png)
-
----
-
-**Tác giả:** Nguyễn Hòa Khiêm — Mã sinh viên 2551271170, học phần CSE122.

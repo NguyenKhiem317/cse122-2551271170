@@ -84,7 +84,3 @@ Không cần cài đặt hay build — không npm, không SASS.
 ![Bảng điều khiển CSE.TLU Admin trên màn hình 1280px](../docs/ex30-demo.png)
 
 ![Dưới 768px bốn thẻ KPI xếp chồng, mỗi thẻ một hàng](../docs/ex30-responsive.png)
-
----
-
-**Tác giả:** Nguyễn Hòa Khiêm — Mã sinh viên 2551271170, học phần CSE122.

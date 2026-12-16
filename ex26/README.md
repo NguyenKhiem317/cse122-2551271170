@@ -83,7 +83,3 @@ Không cần cài đặt hay build — không npm, không SASS.
 ![Giao diện biểu mẫu bài 26 trên màn hình 1280px](../docs/ex26-demo.png)
 
 ![Hộp thông báo sau khi gửi biểu mẫu hợp lệ](../docs/ex26-ketqua.png)
-
----
-
-**Tác giả:** Nguyễn Hòa Khiêm — Mã sinh viên 2551271170, học phần CSE122.

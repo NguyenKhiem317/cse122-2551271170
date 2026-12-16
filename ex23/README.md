@@ -58,7 +58,3 @@ Không cần cài đặt hay build — chỉ HTML và CSS.
 ## Ảnh demo
 
 ![Giao diện bài 23](../docs/ex23-demo.png)
-
----
-
-**Tác giả:** Nguyễn Hòa Khiêm — Mã sinh viên 2551271170, học phần CSE122.

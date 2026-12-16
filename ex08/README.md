@@ -60,7 +60,3 @@ Không cần cài đặt hay build — toàn bộ chuyển hướng do HTML tự
 ## Ảnh demo
 
 ![Giao diện bài 08](../docs/ex08-demo.png)
-
----
-
-**Tác giả:** Nguyễn Hòa Khiêm — Mã sinh viên 2551271170, học phần CSE122.

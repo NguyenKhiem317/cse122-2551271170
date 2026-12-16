@@ -56,7 +56,3 @@ Không cần cài đặt hay build — trang chỉ dùng HTML và CSS thuần, k
 ## Ảnh demo
 
 ![Giao diện bài 21](../docs/ex21-demo.png)
-
----
-
-**Tác giả:** Nguyễn Hòa Khiêm — Mã sinh viên 2551271170, học phần CSE122.

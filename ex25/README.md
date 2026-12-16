@@ -77,7 +77,3 @@ Không cần cài đặt hay build — không npm, không SASS.
 ![Giao diện bài 25 trên màn hình rộng](../docs/ex25-demo.png)
 
 ![Drawer trượt ra từ phải trên màn hình hẹp](../docs/ex25-drawer.png)
-
----
-
-**Tác giả:** Nguyễn Hòa Khiêm — Mã sinh viên 2551271170, học phần CSE122.

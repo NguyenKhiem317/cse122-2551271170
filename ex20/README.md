@@ -63,7 +63,3 @@ không có, ảnh chỉ giữ các hiệu ứng CSS3.
 ## Ảnh demo
 
 ![Giao diện bài 20](../docs/ex20-demo.png)
-
----
-
-**Tác giả:** Nguyễn Hòa Khiêm — Mã sinh viên 2551271170, học phần CSE122.

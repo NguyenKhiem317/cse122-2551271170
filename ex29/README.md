@@ -77,7 +77,3 @@ Không cần cài đặt hay build — không npm, không SASS.
 ## Ảnh demo
 
 ![Bảng kết quả học tập bài 29 trên màn hình 1280px](../docs/ex29-demo.png)
-
----
-
-**Tác giả:** Nguyễn Hòa Khiêm — Mã sinh viên 2551271170, học phần CSE122.

@@ -56,7 +56,3 @@ Không cần cài đặt hay build — trang chỉ dùng HTML và CSS thuần.
 ## Ảnh demo
 
 ![Giao diện bài 06](../docs/ex06-demo.png)
-
----
-
-**Tác giả:** Nguyễn Hòa Khiêm — Mã sinh viên 2551271170, học phần CSE122.
