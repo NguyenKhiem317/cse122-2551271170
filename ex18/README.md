@@ -3,6 +3,8 @@
 **Học phần:** CSE122 — UI/UX Design and Web Programming
 **Sinh viên:** Nguyễn Hòa Khiêm — **Mã sinh viên:** 2551271170
 
+[← Bài 17](../ex17/README.md) · [Mục lục](../README.md) · [Bài 19 →](../ex19/README.md)
+
 Trang bài viết ẩm thực về bông điên điển mùa nước nổi, kèm hộp phụ "Hương vị miền
 Nam" liệt kê bảy món đặc sản. Bài tập về **CSS Grid hai cột không đều (`2fr 1fr`),
 chữ rơi `::first-letter` và danh sách nhiều cột `column-count`**.
