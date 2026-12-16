@@ -4,7 +4,7 @@
 **Học phần:** CSE122 (UI/UX Design and Web Programming)
 
 Repo lưu toàn bộ bài tập thực hành HTML / CSS / JavaScript, mỗi bài một thư mục
-riêng (`ex01/` … `ex29/`) theo đúng cấu trúc bắt buộc của đề.
+riêng (`ex01/` … `ex30/`) theo đúng cấu trúc bắt buộc của đề.
 
 Mỗi thư mục bài tập có một tệp `README.md` riêng trình bày cấu trúc, cách chạy và
 các kỹ thuật đã dùng; ảnh demo đặt ở `docs/` để thư mục bài nộp giữ đúng cây tệp mà
@@ -40,7 +40,10 @@ các kỹ thuật đã dùng; ảnh demo đặt ở `docs/` để thư mục bà
 | 24 | Bảng giá khoá học | Flex `stretch`, `transform` lift, media query | [ex24](ex24/README.md) |
 | 25 | CSE.TLU Travel | Bootstrap 6.0.0-alpha.2, drawer `<dialog>`, variant `lg:`/`md:`, `row g-7` + `md:col-4` | [ex25](ex25/README.md) |
 | 26 | Đăng ký CLB Lập trình Web | Bootstrap 6 form: `row g-5` + `md:col-6`, `form-field`, `.radio`/`.check` không cần `form-check`, `btn-solid theme-*`, `alert theme-success`, `preventDefault` + `checkValidity` | [ex26](ex26/README.md) |
+| 27 | Danh lam thắng cảnh | Bootstrap 6 Card + Dialog + Accordion: `row g-7` + `sm:col-6 lg:col-4`, `btn-solid theme-danger` trong `card-body` flex, `<dialog class="dialog">` với `data-bs-toggle="dialog"` / `data-bs-dismiss="dialog"` / sự kiện `show.bs.dialog` + `relatedTarget`, `<details name="ac">` đóng mở không cần JS | [ex27](ex27/README.md) |
+| 28 | Khám phá điểm đến | Bootstrap 6 `carousel carousel-overlay slide carousel-fade`, `data-bs-autoplay` thay `data-bs-ride`, chú thích tự dựng bằng utility thay `.carousel-caption` đã bị bỏ, `nav-pills` là `inline-flex` phải bọc `d-flex`, `data-bs-toggle="tab"`, `tab-pane` tự fade | [ex28](ex28/README.md) |
 | 29 | Bảng kết quả học tập | Bootstrap 6 bảng + phân trang: `data-bs-theme="dark"` thay `table-dark`, `badge theme-*` thay `text-bg-*`, `table-striped`/`table-hover`/`align-middle`, `table-responsive` (`container-type: inline-size`), `pagination` + `aria-current` | [ex29](ex29/README.md) |
+| 30 | Bảng điều khiển quản trị CSE.TLU Admin | Bootstrap 6 dashboard: `container-fluid` + `row g-0 min-vh-100`, `bg-inverse`/`fg-white`, sidebar 230px, `md:col-3` × 4 thẻ KPI, `progress` 6px, `list-group-flush`, `badge theme-*` | [ex30](ex30/README.md) |
 
 ---
 

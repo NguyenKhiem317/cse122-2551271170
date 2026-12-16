@@ -1,0 +1,15 @@
+/* Bootstrap 6 khai báo color-scheme: light dark nên trang đảo màu theo nền tối của hệ
+   điều hành, làm lệch so với ảnh thiết kế sáng của đề. */
+:root {
+    color-scheme: light;
+}
+
+/* .row.g-0 + .col tự co nên chỉ cần ấn định bề rộng cột bên trái, phần còn lại thuộc main. */
+.sidebar {
+    width: 230px;
+}
+
+/* v6 mặc định --bs-progress-height: 1rem (16px); bảng thiết kế yêu cầu thanh tiến độ cao 6px. */
+.progress {
+    --bs-progress-height: 6px;
+}
