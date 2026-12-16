@@ -3,6 +3,8 @@
 **Học phần:** CSE122 — UI/UX Design and Web Programming
 **Sinh viên:** Nguyễn Hòa Khiêm — **Mã sinh viên:** 2551271170
 
+[← Bài 27](../ex27/README.md) · [Mục lục](../README.md) · [Bài 29 →](../ex29/README.md)
+
 Trang giới thiệu hành trình du lịch dựng bằng **Bootstrap 6.0.0-alpha.2** nạp qua CDN
 (JavaScript ở dạng module), gồm một **Carousel** trình chiếu ba danh thắng và một cụm
 **Nav Pills / Tabs** chuyển ba mẩu thông tin. Nội dung đặt trong `.container` giới hạn
