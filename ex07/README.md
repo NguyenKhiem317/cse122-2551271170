@@ -3,6 +3,8 @@
 **Học phần:** CSE122 — UI/UX Design and Web Programming
 **Sinh viên:** Nguyễn Hòa Khiêm — **Mã sinh viên:** 2551271170
 
+[← Bài 06](../ex06/README.md) · [Mục lục](../README.md) · [Bài 08 →](../ex08/README.md)
+
 Trang mô phỏng một tờ chương trình khuyến mãi dầu gội Double Rich: dải băng tiêu
 đề phía trên, bên dưới là hai khối "Chương trình" và "Giải thưởng" đặt **so le**
 nhau theo lưới. Bài tập về CSS Grid có chỉ định ô đặt (`grid-column` /
