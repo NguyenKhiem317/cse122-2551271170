@@ -91,5 +91,14 @@
 
 <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
 
+<script type="module">
+const md = document.getElementById('md');
+md.addEventListener('show.bs.dialog', (event) => {
+  const nut = event.relatedTarget;
+  if (!nut) return;
+  document.getElementById('mdTitle').textContent = nut.dataset.title;
+  document.getElementById('mdBody').textContent = nut.dataset.info;
+});
+</script>
 </body>
 </html>
