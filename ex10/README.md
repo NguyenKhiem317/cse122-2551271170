@@ -3,6 +3,8 @@
 **Học phần:** CSE122 — UI/UX Design and Web Programming
 **Sinh viên:** Nguyễn Hòa Khiêm — **Mã sinh viên:** 2551271170
 
+[← Bài 09](../ex09/README.md) · [Mục lục](../README.md) · [Bài 11 →](../ex11/README.md)
+
 Trang biểu mẫu liên hệ: họ tên, email, số điện thoại, chủ đề (chọn từ danh sách),
 nội dung, ô đồng ý và hai nút Gửi / Nhập lại. Bài tập về **các loại điều khiển
 `<form>`** — `input` theo `type`, `select`, `textarea`, checkbox, button — kèm
