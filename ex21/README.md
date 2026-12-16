@@ -3,6 +3,8 @@
 **Học phần:** CSE122 — UI/UX Design and Web Programming
 **Sinh viên:** Nguyễn Hòa Khiêm — **Mã sinh viên:** 2551271170
 
+[← Bài 20](../ex20/README.md) · [Mục lục](../README.md) · [Bài 22 →](../ex22/README.md)
+
 Trang mô phỏng cổng thông tin "Trung Tâm Tin học – ĐH KHTN": dải banner có logo, cột
 menu trái, khối nội dung giữa nêu đề bài HTML cơ bản (Đảo chuỗi / Phân tích chuỗi /
 Tìm và thay thế) và cột quảng cáo phải. Bài tập về **`grid-template-areas`** — đặt tên
