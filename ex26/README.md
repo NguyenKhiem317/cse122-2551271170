@@ -3,6 +3,8 @@
 **Học phần:** CSE122 — UI/UX Design and Web Programming
 **Sinh viên:** Nguyễn Hòa Khiêm — **Mã sinh viên:** 2551271170
 
+[← Bài 25](../ex25/README.md) · [Mục lục](../README.md) · [Bài 27 →](../ex27/README.md)
+
 Biểu mẫu đăng ký CLB dựng bằng **Bootstrap 6.0.0-alpha.2** nạp qua CDN, khung 1280px.
 Điểm khác biệt của v6 so với v5 mà bài này dùng hết: lưới có variant viết thẳng trong
 HTML (`md:col-6`), ô nhập và `<select>` cùng dùng `.form-control` (v6 bỏ `.form-select`),
