@@ -3,6 +3,8 @@
 **Học phần:** CSE122 — UI/UX Design and Web Programming
 **Sinh viên:** Nguyễn Hòa Khiêm — **Mã sinh viên:** 2551271170
 
+[← Bài 04](../ex04/README.md) · [Mục lục](../README.md) · [Bài 06 →](../ex06/README.md)
+
 Trang giới thiệu Công ty Hoa tươi Nhân Ái: ảnh sản phẩm ở cột trái, hai mục
 "Giới thiệu" và "Liên hệ" ở cột phải. Bài tập thực hành **CSS Grid hai cột kết hợp
 danh sách đánh dấu (`list-style-type`)** — mỗi mục dùng một kiểu bullet khác nhau.
