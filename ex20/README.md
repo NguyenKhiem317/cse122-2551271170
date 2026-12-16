@@ -3,6 +3,8 @@
 **Học phần:** CSE122 — UI/UX Design and Web Programming
 **Sinh viên:** Nguyễn Hòa Khiêm — **Mã sinh viên:** 2551271170
 
+[← Bài 19](../ex19/README.md) · [Mục lục](../README.md) · [Bài 21 →](../ex21/README.md)
+
 Phòng trưng bày hiệu ứng ảnh tương tác: một tấm ảnh hoa hồng và thanh 13 nút, mỗi nút
 áp một hiệu ứng lên ảnh. Bài tập nâng các filter cũ của IE
 (`progid:DXImageTransform.Microsoft.*`) lên **CSS3 `filter` / `transform` / `mask`**,
