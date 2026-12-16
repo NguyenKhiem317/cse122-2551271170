@@ -3,6 +3,8 @@
 **Học phần:** CSE122 — UI/UX Design and Web Programming
 **Sinh viên:** Nguyễn Hòa Khiêm — **Mã sinh viên:** 2551271170
 
+[← Bài 12](../ex12/README.md) · [Mục lục](../README.md) · [Bài 14 →](../ex14/README.md)
+
 Trang hiển thị giờ hiện thực theo định dạng `hh:mm:ss`: sáu chữ số không vẽ bằng
 font chữ mà dựng hoàn toàn bằng **ảnh GIF** (`images/00.gif` … `images/09.gif`),
 hai dấu hai chấm `haicham.gif` ngăn cách giờ–phút–giây và nhấp nháy mỗi giây, bên
