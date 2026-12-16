@@ -3,6 +3,8 @@
 **Học phần:** CSE122 — UI/UX Design and Web Programming
 **Sinh viên:** Nguyễn Hòa Khiêm — **Mã sinh viên:** 2551271170
 
+[Mục lục](../README.md) · [Bài 02 →](../ex02/README.md)
+
 Trang trình bày một bài thơ về bốn mùa xuân – hạ – thu – đông trong một khổ thơ
 giữa trang: tiêu đề in hoa, ba khổ thơ ngăn cách nhau bằng hai đường kẻ tự vẽ,
 khổ giữa tô màu đỏ để nhấn. Toàn bộ giao diện dựng bằng HTML và CSS thuần, không
