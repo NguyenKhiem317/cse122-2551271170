@@ -3,6 +3,8 @@
 **Học phần:** CSE122 — UI/UX Design and Web Programming
 **Sinh viên:** Nguyễn Hòa Khiêm — **Mã sinh viên:** 2551271170
 
+[← Bài 28](../ex28/README.md) · [Mục lục](../README.md) · [Bài 30 →](../ex30/README.md)
+
 Trang "Bảng kết quả học tập" dựng bằng **Bootstrap 6.0.0-alpha.2** nạp qua CDN, đúng cây
 tệp bắt buộc của đề. Bài này là bài thực hành bộ **lớp màu và khoảng cách mới của v6**:
 huy hiệu trạng thái dùng `theme-success` / `theme-warning` thay cho `text-bg-*` của v5,
