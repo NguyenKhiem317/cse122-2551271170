@@ -3,6 +3,8 @@
 **Học phần:** CSE122 — UI/UX Design and Web Programming
 **Sinh viên:** Nguyễn Hòa Khiêm — **Mã sinh viên:** 2551271170
 
+[← Bài 02](../ex02/README.md) · [Mục lục](../README.md) · [Bài 04 →](../ex04/README.md)
+
 Trang báo dạng bài viết dài về Vịnh Hạ Long: sapo nổi bật trên nền xanh đậm, ảnh
 bài viết đặt bên phải với chú thích, hai đoạn thân bài mở đầu bằng chữ rơi (drop
 cap). Bài tập luyện bố cục báo chí với `float`, typography và `clamp()`.
