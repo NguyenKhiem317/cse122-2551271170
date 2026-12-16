@@ -3,6 +3,8 @@
 **Học phần:** CSE122 — UI/UX Design and Web Programming
 **Sinh viên:** Nguyễn Hòa Khiêm — **Mã sinh viên:** 2551271170
 
+[← Bài 26](../ex26/README.md) · [Mục lục](../README.md) · [Bài 28 →](../ex28/README.md)
+
 Trang giới thiệu ba địa danh dựng bằng **Bootstrap 6.0.0-alpha.2** nạp qua CDN, kết hợp
 đúng ba thành phần của đề: **Card** cho lưới địa danh, **Accordion** cho khối câu hỏi
 thường gặp và **Dialog** cho hộp thoại chi tiết. Điểm đáng chú ý của v6 là hộp thoại
