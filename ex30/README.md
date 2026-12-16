@@ -3,6 +3,8 @@
 **Học phần:** CSE122 — UI/UX Design and Web Programming
 **Sinh viên:** Nguyễn Hòa Khiêm — **Mã sinh viên:** 2551271170
 
+[← Bài 29](../ex29/README.md) · [Mục lục](../README.md)
+
 Trang admin toàn màn hình dựng bằng **Bootstrap 6.0.0-alpha.2** nạp qua CDN, gồm hai cột:
 thanh bên trái cố định 230px màu đảo và vùng nội dung `main.col` tự co chiếm phần còn lại.
 Bài này là bài thuần HTML + CSS — không có JavaScript tự viết, toàn bộ tương tác là lớp
