@@ -3,6 +3,8 @@
 **Học phần:** CSE122 — UI/UX Design and Web Programming
 **Sinh viên:** Nguyễn Hòa Khiêm — **Mã sinh viên:** 2551271170
 
+[← Bài 11](../ex11/README.md) · [Mục lục](../README.md) · [Bài 13 →](../ex13/README.md)
+
 Trang mô phỏng một tờ lịch bloc để bàn kết hợp biểu mẫu tra cứu ngày: tờ lịch hiển
 thị Năm / Tháng / Số ngày / Thứ, dòng lời chào đổi theo giờ thực tế của máy, và
 biểu mẫu bên dưới cho phép nhập ngày bất kỳ để cập nhật tức thì **không tải lại
