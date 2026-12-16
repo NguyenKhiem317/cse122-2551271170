@@ -3,6 +3,8 @@
 **Học phần:** CSE122 — UI/UX Design and Web Programming
 **Sinh viên:** Nguyễn Hòa Khiêm — **Mã sinh viên:** 2551271170
 
+[← Bài 08](../ex08/README.md) · [Mục lục](../README.md) · [Bài 10 →](../ex10/README.md)
+
 Trang hồ sơ cá nhân của "Nguyễn Văn An — Sinh viên CNTT · K67" dựng dạng thẻ hai
 cột: cột trái nền xanh chuyển sắc chứa avatar, họ tên và thông tin liên hệ; cột
 phải liệt kê Giới thiệu, Kỹ năng, Học vấn và Liên kết. Bài tập về **CSS Grid lồng
