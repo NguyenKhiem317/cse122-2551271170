@@ -3,6 +3,8 @@
 **Học phần:** CSE122 — UI/UX Design and Web Programming
 **Sinh viên:** Nguyễn Hòa Khiêm — **Mã sinh viên:** 2551271170
 
+[← Bài 16](../ex16/README.md) · [Mục lục](../README.md) · [Bài 18 →](../ex18/README.md)
+
 Biểu mẫu đăng ký bốn trường (Họ tên, Email, Mật khẩu, Nhập lại mật khẩu) tự kiểm tra
 dữ liệu **ngay khi gõ** và **khi gửi**, tô xanh ô hợp lệ / đỏ ô sai kèm thông báo lỗi
 riêng cho từng trường. Bài tập về JavaScript validate — không dựa vào kiểm tra mặc
