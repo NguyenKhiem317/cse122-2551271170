@@ -3,6 +3,8 @@
 **Học phần:** CSE122 — UI/UX Design and Web Programming
 **Sinh viên:** Nguyễn Hòa Khiêm — **Mã sinh viên:** 2551271170
 
+[← Bài 05](../ex05/README.md) · [Mục lục](../README.md) · [Bài 07 →](../ex07/README.md)
+
 Trang liệt kê tám món ăn Hà Nội và vùng lân cận (Bánh cuốn Thanh Trì, Xôi Hà Nội,
 Chả cá Lã Vọng, Cháo Cóc, Bánh Gai Ninh Giang, Bún Thang Hà Nội, Canh Lằng, Vịt
 quay Lạng Sơn) trong một bảng HTML thật, kèm ảnh minh hoạ ở cột trái. Bài tập về
