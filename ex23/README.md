@@ -3,6 +3,8 @@
 **Học phần:** CSE122 — UI/UX Design and Web Programming
 **Sinh viên:** Nguyễn Hòa Khiêm — **Mã sinh viên:** 2551271170
 
+[← Bài 22](../ex22/README.md) · [Mục lục](../README.md) · [Bài 24 →](../ex24/README.md)
+
 Thư viện ảnh sáu danh thắng Việt Nam (Vịnh Hạ Long, Hang Sơn Đoòng, Thác Bản Giốc,
 Fansipan, Đồng bằng sông Cửu Long, Động Phong Nha) trên lưới 3 cột: rê chuột vào ô nào
 thì ảnh **phóng to nhẹ** và **dải chú thích trượt lên từ đáy** bằng lớp phủ gradient.
