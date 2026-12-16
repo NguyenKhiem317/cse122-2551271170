@@ -38,6 +38,7 @@ các kỹ thuật đã dùng; ảnh demo đặt ở `docs/` để thư mục bà
 | 22 | Chế độ Tối / Sáng | CSS Variables, `classList.toggle`, ARIA | [ex22](ex22/README.md) |
 | 23 | Thư viện ảnh hover | `scale(1.1)`, overlay gradient, không JS | [ex23](ex23/README.md) |
 | 24 | Bảng giá khoá học | Flex `stretch`, `transform` lift, media query | [ex24](ex24/README.md) |
+| 25 | CSE.TLU Travel | Bootstrap 6.0.0-alpha.2, drawer `<dialog>`, variant `lg:`/`md:`, `row g-7` + `md:col-4` | [ex25](ex25/README.md) |
 
 ---
 
@@ -381,75 +382,5 @@ Ví dụ kiểm chứng: `an.nv@tlu.edu.vn` → hợp lệ, còn `an.nv@` → b�
 ### Ảnh demo
 
 ![Giao diện bài 17](docs/ex17-demo.png)
-
-**Tác giả:** Nguyễn Hòa Khiêm — Mã sinh viên 2551271170, học phần CSE122.
-
----
-
-## Bài 25 — CSE.TLU Travel: Navbar và Grid 12 cột với Bootstrap 6
-
-Trang chủ giới thiệu điểm đến du lịch dựng bằng **Bootstrap 6 (6.0.0-alpha.2)** nạp qua
-CDN: tệp CSS bằng thẻ `<link>` thường, tệp JS bằng `<script type="module">`. Hai điểm
-mới của v6 so với bài trước: vùng menu không còn là `.collapse` mà là một thẻ
-`<dialog class="drawer">` do Bootstrap tự quản lý, và hệ lớp tiện ích đổi tên
-(`fg-3` thay `text-body-secondary`, `fs-3xl` thay `.display-*`, variant theo breakpoint
-viết kiểu `lg:navbar-expand` / `md:col-4`).
-
-### Cấu trúc thư mục
-
-```
-ex25/
-├── index.html      — navbar + drawer, khối Hero, lưới 3 thẻ, footer
-├── css/
-│   └── style.css   — color-scheme: light và .card-img-top cao 180px
-└── images/
-    ├── 1-vinh-ha-long.jpg
-    ├── 3-thac-ban-gioc.jpg
-    └── 4-fansipan.jpg
-```
-
-### Cách chạy
-
-1. Mở trực tiếp `ex25/index.html` bằng trình duyệt (cần kết nối internet vì Bootstrap
-   được nạp từ `cdn.jsdelivr.net`), hoặc
-2. Chạy một static server rồi truy cập `http://localhost:3000/ex25/`: `npx serve .`
-
-Bài không cần cài đặt hay build — không npm, không SASS, không một dòng JavaScript tự viết.
-
-### Bảng lớp Bootstrap 6 và kết quả hiển thị
-
-| Thành phần | Lớp Bootstrap 6 | Tác dụng (đã đo trên trình duyệt) |
-| --- | --- | --- |
-| Thanh điều hướng | `navbar lg:navbar-expand bg-primary` + `data-bs-theme="dark"` | Nền xanh chữ trắng; v6 bỏ `.navbar-dark`. Từ 1024px drawer nằm ngang trong navbar và `.navbar-toggler` bị ẩn bằng `display: none !important` |
-| Nút thu gọn | `btn-icon navbar-toggler` | Mở drawer nhờ `data-bs-toggle="drawer"` + `data-bs-target="#menu"` |
-| Vùng menu | `<dialog class="drawer drawer-end">` | Trượt ra từ cạnh phải, rộng 400px (`--bs-drawer-width`), inset 16px, nền phủ mờ; `.drawer-header` (tiêu đề + `.btn-close`) chỉ hiện trên màn hẹp |
-| Cụm menu | `nav navbar-nav ms-auto` | `margin-inline-start: auto` đẩy cụm liên kết sát lề phải |
-| Khối Hero | `p-7 mb-7 bg-white rounded-5 shadow-sm` | Đệm 1.5rem, cách khối dưới 1.5rem, bo góc 0.5rem, bóng nhẹ |
-| Tiêu đề Hero | `fs-3xl fw-bold` | `clamp(2rem, 1.5rem + 1.875vw, 2.5rem)` — cỡ chữ lớn co giãn |
-| Lưới 3 cột | `row g-7` + `md:col-4` | Gap hàng/cột 1.5rem; `col-4` = 12/4 → 3 cột đều nhau từ 768px, dưới 768px tự xếp chồng 1 cột |
-| Thẻ địa danh | `card h-100 shadow-sm` | v6 cho `.card-body` là `display: flex; flex-direction: column; gap`, nên `align-self-start` giữ nút "Xem thêm" gọn bên trái và ba thẻ cùng hàng cao bằng nhau |
-| Chân trang | `bg-black fg-white text-center py-5 mt-7` | Nền đen chữ trắng căn giữa, đệm trên dưới 1rem, cách trên 1.5rem |
-
-### Tính năng & kỹ thuật
-
-- **Drawer bằng `<dialog>` thay cho `.collapse`:** ba liên kết `Trang chủ` (`.active` +
-  `aria-current="page"`), `Điểm đến`, `Liên hệ` nằm trong `#menu`; bấm nút hamburger thì
-  `dialog.open` chuyển sang `true` và `.btn-close` với `data-bs-dismiss="drawer"` đóng lại —
-  tất cả do `bootstrap.bundle.min.js` xử lý, trang không có script riêng.
-- **Variant theo breakpoint của v6:** cú pháp `lg:` / `md:` thay cho lớp
-  `navbar-expand-lg` / `col-md-4` của v5, viết thẳng trong HTML mà không cần khai báo thêm.
-- **`color-scheme: light` trong `style.css`:** Bootstrap 6 khai báo
-  `color-scheme: light dark` và `--bs-bg-1: light-dark(var(--bs-gray-025), var(--bs-gray-950))`
-  nên trang tự đảo theo chế độ tối của hệ điều hành; trên máy đang bật nền tối, khối Hero
-  `.bg-white` thành chữ trắng trên nền trắng. Khoá `:root { color-scheme: light }` giữ trang
-  hiển thị đúng như thiết kế trên mọi máy.
-- **Ba ảnh cùng chiều cao:** `.card-img-top { height: 180px; object-fit: cover; }` — ảnh gốc
-  605×312px khác nhau về tỉ lệ nên phải cắt bằng `cover` thay vì co giãn.
-
-### Ảnh demo
-
-![Giao diện bài 25 trên màn hình rộng](docs/ex25-demo.png)
-
-![Drawer trượt ra từ phải trên màn hình hẹp](docs/ex25-drawer.png)
 
 **Tác giả:** Nguyễn Hòa Khiêm — Mã sinh viên 2551271170, học phần CSE122.
