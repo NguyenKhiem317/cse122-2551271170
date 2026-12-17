@@ -116,7 +116,8 @@ Không cần cài đặt hay build — trang chỉ dùng HTML, CSS và JavaScrip
 Trang chuyên đề giới thiệu sáu kỳ quan thiên nhiên tiêu biểu của Việt Nam: Vịnh Hạ
 Long, Hang Sơn Đoòng, Thác Bản Giốc, Fansipan, Đồng bằng sông Cửu Long và Động
 Phong Nha. Mỗi kỳ quan là một thẻ `article` gồm ảnh, tiêu đề đánh số và đoạn mô tả,
-bố cục theo lưới 3 cột × 2 hàng đúng đặc tả giao diện của đề.
+bố cục theo lưới 3 cột × 2 hàng đúng đặc tả giao diện của đề và tự co còn 2 cột /
+1 cột trên màn hình nhỏ.
 
 ### Cấu trúc thư mục
 
@@ -124,9 +125,16 @@ bố cục theo lưới 3 cột × 2 hàng đúng đặc tả giao diện của 
 ex14/
 ├── index.html      — header, đoạn dẫn nhập, lưới 6 thẻ kỳ quan
 ├── css/
-│   └── style.css   — bảng màu xanh lá, lưới grid, khung thẻ bo góc 8px
-└── js/
-    └── script.js   — đánh số thẻ, chọn thẻ bằng click, bỏ chọn bằng phím Esc
+│   └── style.css   — bảng màu xanh lá, lưới grid, media query 900px / 600px
+├── js/
+│   └── script.js   — đảm bảo số thứ tự 1–6, chọn thẻ bằng click, bỏ chọn bằng Esc
+└── images/
+    ├── vinh-ha-long.jpg            — Vịnh Hạ Long
+    ├── hang-son-doong.jpg          — Hang Sơn Đoòng
+    ├── thac-ban-gioc.jpg           — Thác Bản Giốc
+    ├── fansipan.jpg                — Fansipan
+    ├── dong-bang-song-cuu-long.jpg — Đồng bằng sông Cửu Long
+    └── dong-phong-nha.jpg          — Động Phong Nha
 ```
 
 ### Cách chạy
@@ -147,13 +155,20 @@ Không cần cài đặt hay build — trang chỉ dùng HTML, CSS và JavaScrip
   `grid-template-columns:repeat(3, 1fr)`, `gap:18px`, `padding:20px 24px`.
 - **Thẻ kỳ quan:** `.the` viền `1px solid #e0e6df`, bo góc `8px`; ảnh `height:150px`,
   `object-fit:cover` và `border-bottom:3px solid #2E7D32` tách khỏi phần chữ.
+- **Ảnh tách riêng, không base64:** sáu ảnh nằm ở `ex14/images/*.jpg`, thẻ ảnh dùng
+  `<img src="images/ten-anh.jpg" alt="…" width="580" height="290">` — trình duyệt cache
+  được từng ảnh và `index.html` chỉ còn ~3 KB thay vì phình lên vì chuỗi mã hóa.
 - **Ảnh nét:** sáu ảnh lấy đúng từ bản mẫu của đề, cắt theo ô ảnh (273×136 px) rồi
   phóng 2× bằng `lanczos` kết hợp `unsharp=5:5:1.2` (JPEG `-q:v 4`) để ô `150px` hiển thị
-  sắc nét, không vỡ hạt khi browser upscale.
-- **Nhúng ảnh base64:** cấu trúc nộp của bài không có thư mục `images/`, nên ảnh được
-  nhúng thẳng vào `index.html` dưới dạng `data:image/jpeg;base64,…`.
-- **JavaScript:** gán `data-stt` cho từng thẻ, click để tô thẻ đang chọn
-  (`.duoc-chon` — viền `box-shadow` xanh lá, `transition` mượt), phím `Esc` bỏ chọn.
+  sắc nét, không vỡ hạt khi browser upscale. Thuộc tính `width`/`height` khai báo tỉ lệ
+  thật giúp trình duyệt chừa chỗ, không nhảy layout khi ảnh tải xong.
+- **Responsive:** `@media (max-width: 900px)` hạ lưới xuống `repeat(2, 1fr)` và
+  `@media (max-width: 600px)` còn `1fr` kèm tiêu đề `22px`, nên trên màn hình điện thoại
+  thẻ không bị bóp hẹp, ảnh và chữ vẫn đọc được.
+- **Số thứ tự 1–6:** mỗi `h2` ghi sẵn số (`1. Vịnh Hạ Long` … `6. Động Phong Nha`);
+  JS kiểm tra `/^\d+\./` và tự chèn số nếu thiếu, nên tiêu đề luôn hiển thị đúng 1 đến 6.
+- **JavaScript:** click vào thẻ để tô thẻ đang chọn (`.duoc-chon` — viền `box-shadow`
+  xanh lá, `transition` mượt), bấm lại để bỏ, phím `Esc` xóa toàn bộ lựa chọn.
 
 ### Ảnh demo
 
