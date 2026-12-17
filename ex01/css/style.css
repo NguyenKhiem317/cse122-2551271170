@@ -1,28 +1,46 @@
 * { box-sizing: border-box; }
 
 :root {
-  --vang-nhat: #FFFDE7;
-  --xam-vien: #9E9E9E;
-  --do-dam: #D40000;
-  --hong-phan: #FFD9E6;
-  --xanh-duong: #0033CC;
-  --xuan: #E9F6EC;
-  --ha: #FFF6DE;
-  --thu: #FDEBE3;
-  --dong: #E7F1FB;
-  --vang-dong: #D8C77E;
+  color-scheme: light dark;
+  --frame-bg: #FFFDE7;
+  --frame-border: #9E9E9E;
+  --accent-red: #D40000;
+  --title-band: #FFD9E6;
+  --accent-blue: #0033CC;
+  --season-spring: #E9F6EC;
+  --season-summer: #FFF6DE;
+  --season-autumn: #FDEBE3;
+  --season-winter: #E7F1FB;
+  --scrollbar-thumb: #D8C77E;
+  --scrollbar-thumb-hover: #C6B155;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --frame-bg: #24231B;
+    --frame-border: #7A7A72;
+    --accent-red: #FF6B6B;
+    --title-band: #55303F;
+    --accent-blue: #8FA8FF;
+    --season-spring: #17251A;
+    --season-summer: #262214;
+    --season-autumn: #2E2118;
+    --season-winter: #16203A;
+    --scrollbar-thumb: #6E6132;
+    --scrollbar-thumb-hover: #8A7A40;
+  }
 }
 
 html {
   scrollbar-width: thin;
-  scrollbar-color: var(--vang-dong) var(--ha);
+  scrollbar-color: var(--scrollbar-thumb) var(--season-summer);
 }
 ::-webkit-scrollbar { width: 10px; }
-::-webkit-scrollbar-track { background: var(--ha); }
-::-webkit-scrollbar-thumb { background: var(--vang-dong); border-radius: 5px; }
-::-webkit-scrollbar-thumb:hover { background: #C6B155; }
+::-webkit-scrollbar-track { background: var(--season-summer); }
+::-webkit-scrollbar-thumb { background: var(--scrollbar-thumb); border-radius: 5px; }
+::-webkit-scrollbar-thumb:hover { background: var(--scrollbar-thumb-hover); }
 
-::selection { background: var(--hong-phan); color: var(--do-dam); }
+::selection { background: var(--title-band); color: var(--accent-red); }
 
 body {
   margin: 0;
@@ -33,7 +51,7 @@ body {
   align-items: center;
   padding: 32px 16px;
   font-family: "Times New Roman", Times, Georgia, serif;
-  background: linear-gradient(135deg, var(--xuan) 0%, var(--ha) 30%, var(--thu) 60%, var(--dong) 100%);
+  background: linear-gradient(135deg, var(--season-spring) 0%, var(--season-summer) 30%, var(--season-autumn) 60%, var(--season-winter) 100%);
   background-size: 300% 300%;
 }
 
@@ -42,8 +60,8 @@ body {
   width: 640px;
   max-width: 100%;
   padding: 24px;
-  background-color: var(--vang-nhat);
-  border: 1px solid var(--xam-vien);
+  background-color: var(--frame-bg);
+  border: 1px solid var(--frame-border);
   text-align: center;
   box-shadow: 0 14px 36px rgba(96, 72, 16, 0.14);
   transition: box-shadow 0.4s ease;
@@ -66,8 +84,8 @@ body {
   font-weight: bold;
   text-transform: uppercase;
   letter-spacing: 2px;
-  color: var(--do-dam);
-  background-color: var(--hong-phan);
+  color: var(--accent-red);
+  background-color: var(--title-band);
   transition: letter-spacing 0.4s ease;
 }
 
@@ -85,8 +103,8 @@ body {
 
 .kho:hover { background-color: rgba(212, 175, 55, 0.1); }
 
-.xanh { color: var(--xanh-duong); }
-.do { color: var(--do-dam); }
+.xanh { color: var(--accent-blue); }
+.do { color: var(--accent-red); }
 
 .khung-tho hr {
   width: 55%;
@@ -94,7 +112,7 @@ body {
   margin: 18px auto;
   border: none;
   border-radius: 2px;
-  background-color: var(--xanh-duong);
+  background-color: var(--accent-blue);
 }
 
 @media (max-width: 360px) {
