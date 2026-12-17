@@ -55,9 +55,10 @@ Không cần cài đặt hay build.
   đúng ngữ nghĩa phân cách khổ thơ.
 - **Chữ được tô màu theo khổ:** `.kho.xanh` và `.kho.do` gắn thẳng vào phần tử,
   không cần chọn selector phức tạp.
-- **Chế độ Tối tự động:** `color-scheme: light dark` và
-  `@media (prefers-color-scheme: dark)` chỉ ghi đè các biến màu (trang `#16171F`,
-  thân `#2B2A20`, chữ xanh `#8FA8FF`, đỏ `#FF6B6B`), cấu trúc và số đo giữ nguyên.
+- **Chế độ Tối không phá màu bài thơ:** `color-scheme: light` giữ nguyên bảng
+  màu nhẹ của thẻ, còn `@media (prefers-color-scheme: dark)` chỉ làm tối nền trang
+  (`--page-bg: #16171F`), viền và thanh cuộn — mở trên máy đang dùng theme Tối thì
+  khung thơ vẫn đúng vàng nhạt/hồng phấn/xanh dương như thiết kế.
 - **Thanh cuộn và vùng chọn văn bản cũng được thiết kế:** `scrollbar-width:thin`,
   `scrollbar-color`, `::-webkit-scrollbar { width:10px }` với đầu cuộn bo góc
   `5px` đổi sang `#C6B155` khi rê chuột, và `::selection` đổi màu nền khi bôi đen.
