@@ -72,3 +72,36 @@ p::first-letter {
     padding: 0.1rem 0.35rem 0 0;
     transform: rotate(-2deg);
 }
+
+/* 7. Thich ung man hinh nho (chi dieu chinh khoang trang, giu nguyen cac
+   thong so de yeu cau: 26px / 280px / 3rem / 8px) */
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    article {
+        padding: 18px 20px;
+    }
+
+    .title-bar {
+        padding: 8px 12px;
+    }
+}
+
+/* 8. Ton trong cau it chuyen dong */
+@media (prefers-reduced-motion: reduce) {
+    .anh-banner,
+    .title-bar {
+        transition: none;
+    }
+
+    .anh-banner:hover,
+    .title-bar:hover {
+        transform: none;
+    }
+
+    p::first-letter {
+        transform: none;
+    }
+}
