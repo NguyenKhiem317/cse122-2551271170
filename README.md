@@ -34,7 +34,7 @@ các kỹ thuật đã dùng; ảnh demo đặt ở `docs/` để thư mục bà
 | 18 | Bông điên điển | Grid `2fr 1fr`, `column-count`, drop cap | [ex18](ex18/README.md) |
 | 19 | Mũi Né | Flexbox hai cột, `text-shadow`, viền dashed | [ex19](ex19/README.md) |
 | 20 | Hiệu ứng ảnh | CSS3 `filter`/`transform`/`mask`, SVG filter | [ex20](ex20/README.md) |
-| 21 | Hệ thống bài tập | `grid-template-areas`, `::after` nối danh sách | [ex21](ex21/README.md) |
+| 21 | Hệ thống bài tập | `grid-template-areas`, thẻ semantic, `::after` nối danh sách, `@media` một cột | [ex21](ex21/README.md) |
 | 22 | Chế độ Tối / Sáng | CSS Variables, `classList.toggle`, ARIA | [ex22](ex22/README.md) |
 | 23 | Thư viện ảnh hover | `scale(1.1)`, overlay gradient, không JS | [ex23](ex23/README.md) |
 | 24 | Bảng giá khoá học | Flex `stretch`, `transform` lift, media query | [ex24](ex24/README.md) |
