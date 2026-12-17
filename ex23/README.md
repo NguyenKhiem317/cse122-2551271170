@@ -14,14 +14,20 @@ Toàn bộ hiệu ứng chạy bằng CSS, không một dòng JavaScript.
 
 ```
 ex23/
-├── index.html      — lưới 6 ô ảnh, lớp phủ chú thích, 6 ảnh nhúng base64
-└── css/
-    └── style.css   — grid, transform: scale, overlay gradient, transition
+├── index.html      — lưới 6 ô ảnh, lớp phủ chú thích
+├── css/
+│   └── style.css   — grid, transform: scale, overlay gradient, transition, @media
+└── images/
+    ├── vinh-ha-long.jpg
+    ├── hang-son-doong.jpg
+    ├── thac-ban-gioc.jpg
+    ├── fansipan.jpg
+    ├── dong-bang-song-cuu-long.jpg
+    └── dong-phong-nha.jpg
 ```
 
-Cấu trúc nộp bắt buộc của đề chỉ gồm `index.html` và `css/style.css` (không có thư mục
-`images/`), nên sáu ảnh được nhúng thẳng vào HTML dưới dạng
-`data:image/jpeg;base64,…`.
+Sáu ảnh là tệp `.jpg` riêng trong `images/` theo đúng cây thư mục đề yêu cầu: mỗi ảnh có
+`alt` mô tả, trình duyệt cache được từng tệp và `index.html` chỉ còn ~1.5 KB.
 
 ## Cách chạy
 
@@ -60,13 +66,17 @@ Không cần cài đặt hay build — chỉ HTML và CSS.
   --text-title, --text-muted }` — đổi theme chỉ cần sửa một chỗ.
 - **Nền sáng có loang:** `background: linear-gradient(180deg, #eef4fb 0%, #ffffff 60%)`
   trên chữ `#1f2937`, tiêu đề `#111827`, dòng hướng dẫn `#6b7280`.
-- **Ảnh nhúng base64:** sáu ảnh JPEG 570×316 (lanczos 2× rồi unsharp để không vỡ hạt
-  khi trình duyệt thu về ô 276×180) nhúng thẳng trong HTML, tổng `index.html` ~152 KB.
-  Không có lời gọi mạng nào khi mở trang — ảnh hiển thị cả khi offline, và cấu trúc nộp
-  vẫn đúng hai mục mà đề yêu cầu.
+- **Ảnh tách riêng trong `images/`:** sáu ảnh JPEG 570×316 (lanczos 2× rồi unsharp để không
+  vỡ hạt khi trình duyệt thu về ô 276×180) đặt thành tệp rời thay vì data URI base64 —
+  `index.html` gọn, trình duyệt cache được từng ảnh, và mỗi `<img>` có `alt` cho SEO cùng
+  trình đọc màn hình.
 - **Không dùng JavaScript:** hover hoàn toàn do `:hover` trong CSS, nên trang không có
   `<script>`, `onclick` hay `onload`.
 
 ## Ảnh demo
 
 ![Giao diện bài 23](../docs/ex23-demo.png)
+
+Màn hẹp 600px — lưới tự rút còn 2 cột, không tràn ngang:
+
+![Bài 23 bản responsive](../docs/ex23-responsive.png)
