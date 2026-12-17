@@ -46,11 +46,11 @@ Không cần cài đặt hay build.
   vàng nhạt và hai đường `border-top`/`border-bottom: 1px solid var(--divider)`,
   nên dải hồng của tiêu đề căng hết chiều ngang vùng thân mà không cần `margin`
   âm.
-- **Hai họ chữ tách vai trò:** tiêu đề dùng serif `"Times New Roman"` in hoa
-  `26px` chữ đỏ trên dải hồng; khổ thơ dùng sans-serif `Arial` (bộ ký tự tiếng
-  Việt đầy đủ, dấu thanh không bị tách khỏi chữ) `18px` nghiêng,
-  `line-height:1.7`.
-- **Đường kẻ `hr` viết lại:** `width:55%; height:1px; margin:20px auto;
+- **Một họ chữ serif xuyên suốt:** `body` đặt `"Times New Roman", Times, Georgia,
+  serif` — bộ chữ này phủ đủ dấu thanh tiếng Việt và giữ nguyên hình dáng khi
+  nghiêng. Tiêu đề in hoa `30px` chữ đỏ trên dải hồng, khổ thơ `19px` nghiêng
+  với `line-height:1.6`.
+- **Đường kẻ `hr` viết lại:** `width:55%; height:1px; margin:16px auto;
   border:none` — dùng khối thay cho đường kẻ mặc định của trình duyệt, vẫn giữ
   đúng ngữ nghĩa phân cách khổ thơ.
 - **Chữ được tô màu theo khổ:** `.kho.xanh` và `.kho.do` gắn thẳng vào phần tử,
