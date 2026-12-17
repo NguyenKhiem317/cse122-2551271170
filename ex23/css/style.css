@@ -58,7 +58,7 @@ h1 {
 }
 
 .o-anh:hover img {
-	transform: scale(1.1);
+	transform: scale(1.12);
 }
 
 .lop-phu {
@@ -76,4 +76,30 @@ h1 {
 .chu-thich {
 	font-size: 13px;
 	color: #ffffff;
+}
+
+/* Responsive: luoi 3 cot -> 2 cot -> 1 cot */
+@media (max-width: 768px) {
+	body {
+		padding: 12px;
+	}
+
+	.luoi-anh {
+		grid-template-columns: repeat(2, 1fr);
+	}
+}
+
+@media (max-width: 480px) {
+	.thu-vien {
+		padding: 16px;
+		border-radius: 12px;
+	}
+
+	.luoi-anh {
+		grid-template-columns: 1fr;
+	}
+
+	.o-anh img {
+		height: 200px;
+	}
 }
