@@ -4,7 +4,46 @@
 **Học phần:** CSE122 (UI/UX Design and Web Programming)
 
 Repo lưu toàn bộ bài tập thực hành HTML / CSS / JavaScript, mỗi bài một thư mục
-riêng (`ex01/` … `ex24/`) theo đúng cấu trúc bắt buộc của đề.
+riêng (`ex01/` … `ex30/`) theo đúng cấu trúc bắt buộc của đề.
+
+Mỗi thư mục bài tập có một tệp `README.md` riêng trình bày cấu trúc, cách chạy và
+các kỹ thuật đã dùng; ảnh demo đặt ở `docs/` để thư mục bài nộp giữ đúng cây tệp mà
+đề yêu cầu.
+
+## Mục lục
+
+| Bài | Chủ đề | Kỹ thuật trọng tâm | README |
+| --- | --- | --- | --- |
+| 01 | Bốn mùa | CSS Variables, gradient, `@keyframes`, `prefers-reduced-motion` | [ex01](ex01/README.md) |
+| 02 | Hành trình Trung Hoa | `float` cho chữ chạy quanh ảnh, `text-shadow` | [ex02](ex02/README.md) |
+| 03 | Vịnh Hạ Long | `float` + `figure`, drop cap, `clamp()`, Google Fonts | [ex03](ex03/README.md) |
+| 04 | Đà Nẵng | block flow, `object-fit:cover`, `::first-letter` | [ex04](ex04/README.md) |
+| 05 | Hoa tươi Nhân Ái | Grid hai cột, `list-style-type` | [ex05](ex05/README.md) |
+| 06 | Các món ngon Hà Nội | `<table>` + `border-collapse`, zebra striping | [ex06](ex06/README.md) |
+| 07 | Khuyến mãi Double Rich | Grid đặt ô chỉ định, `float`, clearfix | [ex07](ex07/README.md) |
+| 08 | Ai? Cái gì? Ở đâu? | Flexbox, liên kết nội trang, pseudo-class | [ex08](ex08/README.md) |
+| 09 | Hồ sơ cá nhân | Grid lồng Flex, avatar tròn, pill chip | [ex09](ex09/README.md) |
+| 10 | Liên hệ với chúng tôi | Biểu mẫu, `label for`, focus ring | [ex10](ex10/README.md) |
+| 11 | Thư viện ảnh Việt Nam | `figure`/`figcaption`, `object-fit:cover` | [ex11](ex11/README.md) |
+| 12 | Tờ lịch bloc | `Date().getDay()`, `preventDefault`, data URI | [ex12](ex12/README.md) |
+| 13 | Đồng hồ điện tử | `setInterval`, đổi `src` ảnh GIF, `steps()` | [ex13](ex13/README.md) |
+| 14 | 6 kỳ quan Việt Nam | Grid 3×2, `data-*`, chọn thẻ bằng click | [ex14](ex14/README.md) |
+| 15 | Máy tính bỏ túi | Recursive descent, không dùng `eval` | [ex15](ex15/README.md) |
+| 16 | Danh sách việc cần làm | Event delegation, `textContent` chống XSS | [ex16](ex16/README.md) |
+| 17 | Kiểm tra biểu mẫu | Bảng quy tắc, `input`/`submit`, regex | [ex17](ex17/README.md) |
+| 18 | Bông điên điển | Grid `2fr 1fr`, `column-count`, drop cap | [ex18](ex18/README.md) |
+| 19 | Mũi Né | Flexbox hai cột, `text-shadow`, viền dashed | [ex19](ex19/README.md) |
+| 20 | Hiệu ứng ảnh | CSS3 `filter`/`transform`/`mask`, SVG filter | [ex20](ex20/README.md) |
+| 21 | Hệ thống bài tập | `grid-template-areas`, `::after` nối danh sách | [ex21](ex21/README.md) |
+| 22 | Chế độ Tối / Sáng | CSS Variables, `classList.toggle`, ARIA | [ex22](ex22/README.md) |
+| 23 | Thư viện ảnh hover | `scale(1.1)`, overlay gradient, không JS | [ex23](ex23/README.md) |
+| 24 | Bảng giá khoá học | Flex `stretch`, `transform` lift, media query | [ex24](ex24/README.md) |
+| 25 | CSE.TLU Travel | Bootstrap 6.0.0-alpha.2, drawer `<dialog>`, variant `lg:`/`md:`, `row g-7` + `md:col-4` | [ex25](ex25/README.md) |
+| 26 | Đăng ký CLB Lập trình Web | Bootstrap 6 form: `row g-5` + `md:col-6`, `form-field`, `.radio`/`.check` không cần `form-check`, `btn-solid theme-*`, `alert theme-success`, `preventDefault` + `checkValidity` | [ex26](ex26/README.md) |
+| 27 | Danh lam thắng cảnh | Bootstrap 6 Card + Dialog + Accordion: `row g-7` + `sm:col-6 lg:col-4`, `btn-solid theme-danger` trong `card-body` flex, `<dialog class="dialog">` với `data-bs-toggle="dialog"` / `data-bs-dismiss="dialog"` / sự kiện `show.bs.dialog` + `relatedTarget`, `<details name="ac">` đóng mở không cần JS | [ex27](ex27/README.md) |
+| 28 | Khám phá điểm đến | Bootstrap 6 `carousel carousel-overlay slide carousel-fade`, `data-bs-autoplay` thay `data-bs-ride`, chú thích tự dựng bằng utility thay `.carousel-caption` đã bị bỏ, `nav-pills` là `inline-flex` phải bọc `d-flex`, `data-bs-toggle="tab"`, `tab-pane` tự fade | [ex28](ex28/README.md) |
+| 29 | Bảng kết quả học tập | Bootstrap 6 bảng + phân trang: `data-bs-theme="dark"` thay `table-dark`, `badge theme-*` thay `text-bg-*`, `table-striped`/`table-hover`/`align-middle`, `table-responsive` (`container-type: inline-size`), `pagination` + `aria-current` | [ex29](ex29/README.md) |
+| 30 | Bảng điều khiển quản trị CSE.TLU Admin | Bootstrap 6 dashboard: `container-fluid` + `row g-0 min-vh-100`, `bg-inverse`/`fg-white`, sidebar 230px, `md:col-3` × 4 thẻ KPI, `progress` 6px, `list-group-flush`, `badge theme-*` | [ex30](ex30/README.md) |
 
 ---
 
@@ -363,5 +402,3 @@ Ví dụ kiểm chứng: `an.nv@tlu.edu.vn` → hợp lệ, còn `an.nv@` → b�
 ### Ảnh demo
 
 ![Giao diện bài 17](docs/ex17-demo.png)
-
-**Tác giả:** Nguyễn Hòa Khiêm — Mã sinh viên 2551271170, học phần CSE122.

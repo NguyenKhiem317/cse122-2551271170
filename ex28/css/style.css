@@ -1,0 +1,16 @@
+/* Bootstrap 6 khai báo color-scheme: light dark nên trang tự đảo màu theo hệ điều hành;
+   khoá về light giữ giao diện khớp ảnh thiết kế của đề. */
+:root {
+    color-scheme: light;
+}
+
+/* Nội dung giới hạn 900px theo đề bài. */
+.container {
+    max-width: 900px;
+}
+
+/* Ảnh carousel cao cố định 360px, cắt theo tỷ lệ khung mà không méo hình. */
+.carousel-item img {
+    height: 360px;
+    object-fit: cover;
+}
