@@ -32,14 +32,19 @@ Không cần cài đặt hay build.
 
 ## Tính năng & kỹ thuật
 
-- **Bảng màu tập trung ở biến CSS:** `:root` khai báo `--vang-nhat: #FFFDE7`,
-  `--xam-vien: #9E9E9E`, `--do-dam: #D40000`, `--hong-phan: #FFD9E6`,
-  `--xanh-duong: #0033CC` và bốn màu mùa `--xuan: #E9F6EC`, `--ha: #FFF6DE`,
-  `--thu: #FDEBE3`, `--dong: #E7F1FB`, `--vang-dong: #D8C77E` — sửa một dòng là
+- **Bảng màu tập trung ở biến CSS:** `:root` khai báo `--frame-bg: #FFFDE7`,
+  `--frame-border: #9E9E9E`, `--accent-red: #D40000`, `--title-band: #FFD9E6`,
+  `--accent-blue: #0033CC` cùng bốn màu mùa `--season-spring: #E9F6EC`,
+  `--season-summer: #FFF6DE`, `--season-autumn: #FDEBE3`,
+  `--season-winter: #E7F1FB`, `--scrollbar-thumb: #D8C77E` — sửa một dòng là
   cả trang đổi theo.
-- **Nền chuyển bốn mùa:** `linear-gradient(135deg, var(--xuan) 0%, var(--ha) 30%,
-  var(--thu) 60%, var(--dong) 100%)` với `background-size: 300% 300%` để màu có
-  dư địa trôi, chạy qua `@keyframes doi-mua` `26s ease-in-out infinite`.
+- **Nền chuyển bốn mùa:** `linear-gradient(135deg, var(--season-spring) 0%,
+  var(--season-summer) 30%, var(--season-autumn) 60%, var(--season-winter) 100%)`
+  với `background-size: 300% 300%` để màu có dư địa trôi, chạy qua
+  `@keyframes doi-mua` `26s ease-in-out infinite`.
+- **Chế độ Tối tự động:** `color-scheme: light dark` và
+  `@media (prefers-color-scheme: dark)` chỉ ghi đè các biến màu (chữ xanh
+  `#8FA8FF`, đỏ `#FF6B6B` trên khung nâu trầm), cấu trúc và số đo giữ nguyên.
 - **Bố cục giữa trang:** `body { display:flex; justify-content:center;
   align-items:center; min-height:100vh }` (kèm `100svh` cho trình duyệt di động),
   khổ thơ `width:640px; max-width:100%`.

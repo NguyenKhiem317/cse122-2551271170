@@ -14,7 +14,7 @@ các kỹ thuật đã dùng; ảnh demo đặt ở `docs/` để thư mục bà
 
 | Bài | Chủ đề | Kỹ thuật trọng tâm | README |
 | --- | --- | --- | --- |
-| 01 | Bốn mùa | CSS Variables, gradient, `@keyframes`, `prefers-reduced-motion` | [ex01](ex01/README.md) |
+| 01 | Bốn mùa | CSS Variables, gradient, `@keyframes`, `prefers-reduced-motion`, `prefers-color-scheme` | [ex01](ex01/README.md) |
 | 02 | Hành trình Trung Hoa | `float` cho chữ chạy quanh ảnh, `text-shadow` | [ex02](ex02/README.md) |
 | 03 | Vịnh Hạ Long | `float` + `figure`, drop cap, `clamp()`, Google Fonts | [ex03](ex03/README.md) |
 | 04 | Đà Nẵng | block flow, `object-fit:cover`, `::first-letter` | [ex04](ex04/README.md) |
