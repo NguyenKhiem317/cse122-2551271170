@@ -17,7 +17,7 @@ các kỹ thuật đã dùng; ảnh demo đặt ở `docs/` để thư mục bà
 | 01 | Bốn mùa | CSS Variables, gradient, `@keyframes`, `prefers-reduced-motion` | [ex01](ex01/README.md) |
 | 02 | Hành trình Trung Hoa | `float` cho chữ chạy quanh ảnh, `text-shadow` | [ex02](ex02/README.md) |
 | 03 | Vịnh Hạ Long | `float` + `figure`, drop cap, `clamp()`, Google Fonts | [ex03](ex03/README.md) |
-| 04 | Đà Nẵng | block flow, `object-fit:cover`, `::first-letter` | [ex04](ex04/README.md) |
+| 04 | Đà Nẵng | `object-fit:cover`, `::first-letter`, `transform` + `@media` | [ex04](ex04/README.md) |
 | 05 | Hoa tươi Nhân Ái | Grid hai cột, `list-style-type` | [ex05](ex05/README.md) |
 | 06 | Các món ngon Hà Nội | `<table>` + `border-collapse`, zebra striping | [ex06](ex06/README.md) |
 | 07 | Khuyến mãi Double Rich | Grid đặt ô chỉ định, `float`, clearfix | [ex07](ex07/README.md) |
