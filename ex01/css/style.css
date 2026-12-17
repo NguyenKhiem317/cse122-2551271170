@@ -1,7 +1,7 @@
 * { box-sizing: border-box; }
 
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
   --page-bg: #F2F3FF;
   --card-bg: #FFFFFF;
   --frame-bg: #FFFDE7;
@@ -17,13 +17,7 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --page-bg: #16171F;
-    --card-bg: #232428;
-    --frame-bg: #2B2A20;
     --frame-border: #6B6B6B;
-    --divider: #4A4A44;
-    --accent-red: #FF6B6B;
-    --title-band: #55303F;
-    --accent-blue: #8FA8FF;
     --scrollbar-thumb: #6E6132;
     --scrollbar-thumb-hover: #8A7A40;
   }
