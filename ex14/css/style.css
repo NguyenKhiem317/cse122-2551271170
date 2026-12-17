@@ -69,3 +69,19 @@ header h1 {
     line-height: 1.5;
     margin: 0;
 }
+
+@media (max-width: 900px) {
+    .luoi-ky-quan {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .luoi-ky-quan {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+}

@@ -7,7 +7,10 @@ function chon(theDuocChon) {
 }
 
 cacThe.forEach((the, i) => {
-    the.dataset.stt = i + 1;
+    const tieuDe = the.querySelector('h2');
+    if (!/^\d+\./.test(tieuDe.textContent.trim())) {
+        tieuDe.textContent = `${i + 1}. ${tieuDe.textContent}`;
+    }
     the.addEventListener('click', () => chon(the));
 });
 
