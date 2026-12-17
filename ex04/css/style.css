@@ -38,6 +38,12 @@ h1 span {
     object-fit: cover;
     border-radius: 8px;
     margin: 16px 0;
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.anh-banner:hover {
+    transform: scale(1.02);
+    box-shadow: 0 10px 22px rgba(21, 101, 192, .25);
 }
 
 /* 4. Thanh tieu de phu */
@@ -48,6 +54,12 @@ h1 span {
     padding: 8px 16px;
     margin: 16px 0;
     font-weight: 600;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.title-bar:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(21, 101, 192, .35);
 }
 
 /* 6. Drop Cap */
@@ -58,4 +70,38 @@ p::first-letter {
     float: left;
     line-height: 0.85;
     padding: 0.1rem 0.35rem 0 0;
+    transform: rotate(-2deg);
+}
+
+/* 7. Thich ung man hinh nho (chi dieu chinh khoang trang, giu nguyen cac
+   thong so de yeu cau: 26px / 280px / 3rem / 8px) */
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    article {
+        padding: 18px 20px;
+    }
+
+    .title-bar {
+        padding: 8px 12px;
+    }
+}
+
+/* 8. Ton trong cau it chuyen dong */
+@media (prefers-reduced-motion: reduce) {
+    .anh-banner,
+    .title-bar {
+        transition: none;
+    }
+
+    .anh-banner:hover,
+    .title-bar:hover {
+        transform: none;
+    }
+
+    p::first-letter {
+        transform: none;
+    }
 }

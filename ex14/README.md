@@ -16,13 +16,21 @@ bố cục lưới 3 cột × 2 hàng; bấm vào thẻ để chọn, bấm `Esc
 ex14/
 ├── index.html      — header, đoạn dẫn nhập, lưới 6 thẻ kỳ quan
 ├── css/
-│   └── style.css   — bảng màu xanh lá, lưới grid, khung thẻ bo góc 8px
-└── js/
-    └── script.js   — đánh số thẻ, chọn thẻ bằng click, bỏ chọn bằng phím Esc
+│   └── style.css   — bảng màu xanh lá, lưới grid, media query 900px / 600px
+├── js/
+│   └── script.js   — đảm bảo số thứ tự 1–6, chọn thẻ bằng click, bỏ chọn bằng Esc
+└── images/
+    ├── vinh-ha-long.jpg            — Vịnh Hạ Long
+    ├── hang-son-doong.jpg          — Hang Sơn Đoòng
+    ├── thac-ban-gioc.jpg           — Thác Bản Giốc
+    ├── fansipan.jpg                — Fansipan
+    ├── dong-bang-song-cuu-long.jpg — Đồng bằng sông Cửu Long
+    └── dong-phong-nha.jpg          — Động Phong Nha
 ```
 
-Cấu trúc nộp của đề không có thư mục `images/`, nên sáu ảnh được nhúng thẳng vào
-`index.html` dưới dạng `data:image/jpeg;base64,…`.
+Sáu ảnh là file riêng trong `images/` chứ không nhúng `data:image/jpeg;base64,…`:
+`index.html` nhẹ (~3 KB), trình duyệt cache được từng ảnh và thời gian tải/parse
+trang nhanh hơn.
 
 ## Cách chạy
 
@@ -42,14 +50,18 @@ Không cần cài đặt hay build — trang chỉ dùng HTML, CSS và JavaScrip
   gap:18px; padding:20px 24px }`.
 - **Thẻ kỳ quan:** `.the` viền `1px solid #e0e6df`, bo góc `8px`; ảnh `height:150px`
   với `object-fit:cover` và `border-bottom:3px solid #2E7D32` tách khỏi phần chữ.
-- **Chọn thẻ bằng JavaScript:** gán `data-stt` cho từng thẻ, click bật class
-  `.duoc-chon` (viền `box-shadow` xanh lá, `transition` mượt); phím `Esc` gỡ chọn —
-  dùng `data-*` thay vì đánh index cứng trong HTML.
+- **Chọn thẻ bằng JavaScript:** click bật class `.duoc-chon` (viền `box-shadow` xanh
+  lá, `transition` mượt), bấm lại hoặc phím `Esc` để gỡ chọn.
+- **Số thứ tự 1–6:** mỗi `h2` ghi sẵn số (`1. Vịnh Hạ Long` … `6. Động Phong Nha`);
+  JS kiểm tra `/^\d+\./` và tự chèn số nếu thiếu, nên tiêu đề luôn đánh số 1 đến 6.
 - **Ảnh nét từ bản mẫu của đề:** sáu ảnh cắt theo ô ảnh (273×136 px) rồi phóng 2×
   bằng `lanczos` kết hợp `unsharp=5:5:1.2` (JPEG `-q:v 4`) để ô `150px` hiển thị sắc
   nét, không vỡ hạt khi trình duyệt upscale.
-- **Nhúng base64 thay vì thư mục ảnh:** giữ đúng cấu trúc nộp bắt buộc mà ảnh vẫn
-  hiển thị đầy đủ khi mở offline.
+- **Khai báo `width`/`height` trên `<img>`:** trình duyệt chừa sẵn tỉ lệ khung, trang
+  không bị nhảy layout trong lúc ảnh tải.
+- **Responsive:** `@media (max-width: 900px)` hạ lưới xuống `repeat(2, 1fr)`,
+  `@media (max-width: 600px)` còn `1fr` và tiêu đề header giảm còn `22px`, nên trên
+  điện thoại thẻ không bị bóp hẹp, ảnh và chữ vẫn đọc được.
 
 ## Ảnh demo
 

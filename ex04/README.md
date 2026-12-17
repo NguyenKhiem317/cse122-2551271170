@@ -7,8 +7,8 @@
 
 Trang giới thiệu thành phố Đà Nẵng: cầu Rồng, sông Hàn, Bà Nà Hills và bán đảo
 Sơn Trà. Đây là bài tập trình bày khối văn bản cơ bản — banner, tiêu đề phụ,
-chữ rơi và `object-fit` cho ảnh — dựng bằng luồng khối (block flow) thuần, không
-dùng `float`, `flex` hay `grid`.
+chữ rơi và `object-fit` cho ảnh — dựng theo luồng khối (block flow), chỉ dùng
+`float` cho chữ cái đầu đoạn.
 
 ## Cấu trúc thư mục
 
@@ -16,7 +16,7 @@ dùng `float`, `flex` hay `grid`.
 ex04/
 ├── index.html      — tiêu đề kép, ảnh banner, hai đoạn văn, thanh tiêu đề phụ
 ├── css/
-│   └── style.css   — object-fit, drop cap, title-bar
+│   └── style.css   — object-fit, drop cap, title-bar, transform, media query
 └── images/
     └── da-nang.jpg — toàn cảnh Đà Nẵng về đêm bên sông Hàn
 ```
@@ -51,6 +51,18 @@ Không cần cài đặt hay build — trang chỉ dùng HTML và CSS thuần.
 - **Nhấn mạnh trong đoạn:** hai `<strong>` làm nổi các địa danh trong đoạn dẫn.
 - **Dòng chữ dễ đọc:** `line-height:1.6`, font `"Segoe UI", Arial, sans-serif`,
   `h1 { text-transform:uppercase; font-size:26px }`.
+- **`transform` cho banner:** `.anh-banner:hover { transform:scale(1.02) }` kèm
+  `transition: transform .35s ease, box-shadow .35s ease` — ảnh phồng nhẹ và đổ
+  bóng xanh khi rê chuột, không làm vỡ khung 280px vì `transform` không đổi flow.
+- **`transform` cho thanh tiêu đề phụ:** `.title-bar:hover { translateY(-2px) }`
+  — thanh nâng lên 2px kèm bóng đổ, tạo cảm giác nổi khỏi mặt giấy.
+- **`transform` cho chữ rơi:** `p::first-letter { transform: rotate(-2deg) }` —
+  chữ cái đầu nghiêng nhẹ, đủ để nhận ra mà không lệch dòng.
+- **Thích ứng màn hình nhỏ:** `@media (max-width:600px)` chỉ giảm padding của
+  `body`, `article` và `.title-bar`; các thông số đề bài yêu cầu (26px, 280px,
+  3rem, bo góc 8px) giữ nguyên ở mọi kích thước.
+- **Tôn trọng tuỳ chọn giảm chuyển động:** `@media (prefers-reduced-motion:reduce)`
+  tắt `transition` và đưa mọi `transform` về `none`.
 
 ## Ảnh demo
 
