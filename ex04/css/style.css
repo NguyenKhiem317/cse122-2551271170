@@ -38,6 +38,12 @@ h1 span {
     object-fit: cover;
     border-radius: 8px;
     margin: 16px 0;
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.anh-banner:hover {
+    transform: scale(1.02);
+    box-shadow: 0 10px 22px rgba(21, 101, 192, .25);
 }
 
 /* 4. Thanh tieu de phu */
