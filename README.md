@@ -36,7 +36,7 @@ các kỹ thuật đã dùng; ảnh demo đặt ở `docs/` để thư mục bà
 | 20 | Hiệu ứng ảnh | CSS3 `filter`/`transform`/`mask`, SVG filter | [ex20](ex20/README.md) |
 | 21 | Hệ thống bài tập | `grid-template-areas`, thẻ semantic, `::after` nối danh sách, `@media` một cột | [ex21](ex21/README.md) |
 | 22 | Chế độ Tối / Sáng | CSS Variables, `classList.toggle`, ARIA | [ex22](ex22/README.md) |
-| 23 | Thư viện ảnh hover | `scale(1.1)`, overlay gradient, không JS | [ex23](ex23/README.md) |
+| 23 | Thư viện ảnh hover | `scale(1.12)`, overlay gradient, `@media` 3→2→1 cột, không JS | [ex23](ex23/README.md) |
 | 24 | Bảng giá khoá học | Flex `stretch`, `transform` lift, media query | [ex24](ex24/README.md) |
 | 25 | CSE.TLU Travel | Bootstrap 6.0.0-alpha.2, drawer `<dialog>`, variant `lg:`/`md:`, `row g-7` + `md:col-4` | [ex25](ex25/README.md) |
 | 26 | Đăng ký CLB Lập trình Web | Bootstrap 6 form: `row g-5` + `md:col-6`, `form-field`, `.radio`/`.check` không cần `form-check`, `btn-solid theme-*`, `alert theme-success`, `preventDefault` + `checkValidity` | [ex26](ex26/README.md) |

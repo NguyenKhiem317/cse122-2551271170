@@ -6,22 +6,28 @@
 [← Bài 22](../ex22/README.md) · [Mục lục](../README.md) · [Bài 24 →](../ex24/README.md)
 
 Thư viện ảnh sáu danh thắng Việt Nam (Vịnh Hạ Long, Hang Sơn Đoòng, Thác Bản Giốc,
-Fansipan, Đồng bằng sông Cửu Long, Động Phong Nha) trên lưới 3 cột: rê chuột vào ô nào
-thì ảnh **phóng to nhẹ** và **dải chú thích trượt lên từ đáy** bằng lớp phủ gradient.
-Toàn bộ hiệu ứng chạy bằng CSS, không một dòng JavaScript.
+Fansipan, Đồng bằng sông Cửu Long, Động Phong Nha) trên lưới 3 cột (tự rút còn 2 rồi 1
+cột trên màn hẹp): rê chuột vào ô nào thì ảnh **phóng to nhẹ** và **dải chú thích trượt
+lên từ đáy** bằng lớp phủ gradient. Toàn bộ hiệu ứng chạy bằng CSS, không một dòng JavaScript.
 
 ## Cấu trúc thư mục
 
 ```
 ex23/
-├── index.html      — lưới 6 ô ảnh, lớp phủ chú thích, 6 ảnh nhúng base64
-└── css/
-    └── style.css   — grid, transform: scale, overlay gradient, transition
+├── index.html      — lưới 6 ô ảnh, lớp phủ chú thích
+├── css/
+│   └── style.css   — grid, transform: scale, overlay gradient, transition, @media
+└── images/
+    ├── vinh-ha-long.jpg
+    ├── hang-son-doong.jpg
+    ├── thac-ban-gioc.jpg
+    ├── fansipan.jpg
+    ├── dong-bang-song-cuu-long.jpg
+    └── dong-phong-nha.jpg
 ```
 
-Cấu trúc nộp bắt buộc của đề chỉ gồm `index.html` và `css/style.css` (không có thư mục
-`images/`), nên sáu ảnh được nhúng thẳng vào HTML dưới dạng
-`data:image/jpeg;base64,…`.
+Sáu ảnh là tệp `.jpg` riêng trong `images/` — mỗi ảnh có `alt` mô tả, trình duyệt cache
+được từng tệp và `index.html` gọn (~1.5 KB) thay vì phình vì base64.
 
 ## Cách chạy
 
@@ -34,10 +40,10 @@ Không cần cài đặt hay build — chỉ HTML và CSS.
 ## Tính năng & kỹ thuật
 
 - **Phóng ảnh khi rê chuột — trọng tâm bài:** `.o-anh:hover img {
-  transform: scale(1.1) }` với `transition: transform 0.4s ease` gắn trên `img` (không
+  transform: scale(1.12) }` với `transition: transform 0.4s ease` gắn trên `img` (không
   phải trên `:hover`), nên ảnh zoom vào lẫn thu ra đều mượt.
 - **Ảnh phóng không tràn ô:** `.o-anh { position:relative; overflow:hidden }` —
-  `overflow:hidden` cắt 10% ảnh lớn lên, giữ nguyên lưới; `position:relative` làm mốc
+  `overflow:hidden` cắt phần ảnh lớn lên, giữ nguyên lưới; `position:relative` làm mốc
   cho lớp phủ absolute bên trong.
 - **Dải chú thích bằng gradient:** `.lop-phu { position:absolute; left:0; right:0;
   bottom:0; height:50% }` nền `linear-gradient(180deg, rgba(0,0,0,0.85),
@@ -52,11 +58,18 @@ Không cần cài đặt hay build — chỉ HTML và CSS.
   `box-shadow: 0 4px 12px rgba(0,0,0,0.20)`.
 - **Nền sáng có loang:** `background: linear-gradient(180deg, #eef4fb 0%, #ffffff 60%)`
   trên chữ `#1f2937`, tiêu đề `#111827`, dòng hướng dẫn `#6b7280`.
-- **Ảnh nhúng base64:** không có lời gọi mạng nào khi mở trang — ảnh hiển thị cả khi
-  offline, và cấu trúc nộp vẫn đúng hai mục mà đề yêu cầu.
+- **Ảnh riêng lẻ, không nhúng base64:** mỗi ảnh là một tệp trong `images/` — trình duyệt
+  cache được từng tệp, HTML nhẹ và ảnh vẫn có `alt` cho công cụ tìm kiếm và trình đọc màn hình.
+- **Viewport + responsive:** `<meta name="viewport" content="width=device-width,
+  initial-scale=1">` để tỉ lệ đúng trên thiết bị di động; `@media (max-width: 768px)`
+  đổi lưới sang 2 cột, `@media (max-width: 480px)` còn 1 cột và ảnh cao 200px.
 - **Không dùng JavaScript:** hover hoàn toàn do `:hover` trong CSS, nên trang không có
   `<script>`, `onclick` hay `onload`.
 
 ## Ảnh demo
 
 ![Giao diện bài 23](../docs/ex23-demo.png)
+
+Màn hẹp 600px — lưới tự rút còn 2 cột:
+
+![Bài 23 bản responsive](../docs/ex23-responsive.png)
