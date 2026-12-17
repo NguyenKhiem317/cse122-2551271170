@@ -1,0 +1,11 @@
+/* Bootstrap 6 khai báo color-scheme: light dark, nên trên máy đang bật nền tối
+   trang sẽ tự đảo màu và lệch so với ảnh thiết kế của đề. Khoá về light giữ
+   giao diện ổn định; thead vẫn tối vì data-bs-theme="dark" đặt lại color-scheme. */
+:root {
+    color-scheme: light;
+}
+
+/* Khoảng trống xám quanh thẻ theo ảnh thiết kế — .container chỉ có padding ngang. */
+body.bg-1 > .container {
+    padding-block: 1.5rem;
+}

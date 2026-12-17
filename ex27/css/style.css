@@ -1,0 +1,11 @@
+/* Bootstrap 6 khai báo color-scheme: light dark, nên trên máy bật nền tối trang tự đảo
+   màu và lệch so với ảnh thiết kế của đề — khoá về light giữ giao diện ổn định. */
+:root {
+    color-scheme: light;
+}
+
+/* Ảnh thẻ cao đều 175px, phần thừa bị cắt thay vì giãn theo tỉ lệ gốc 605×312. */
+.card-img-top {
+    height: 175px;
+    object-fit: cover;
+}
