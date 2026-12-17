@@ -28,7 +28,8 @@ body {
     gap: 8px;
 }
 
-
+.grid-container > * {
+    min-width: 0;
 }
 
 /* 1. Banner */
@@ -148,3 +149,36 @@ body {
     display: block;
 }
 
+/* Responsive */
+@media (max-width: 768px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto 1fr auto;
+        grid-template-areas:
+            "banner"
+            "menu"
+            "main"
+            "qc";
+    }
+
+    .banner {
+        min-height: 90px;
+        padding: 12px 20px;
+    }
+
+    .menu {
+        padding-top: 0;
+    }
+
+    .menu a {
+        padding: 12px 18px;
+    }
+
+    .qc {
+        flex-direction: row;
+    }
+
+    .qc img {
+        height: 160px;
+    }
+}
