@@ -1,6 +1,6 @@
 # CSE122 — Bài tập lập trình Web
 
-**Sinh viên:** Nguyễn Hòa Khiêm — **Mã sinh viên:** 2551271170
+**Sinh viên:** Nguyễn Đăng Đức Khiêm — **Mã sinh viên:** 2551271170
 **Học phần:** CSE122 (UI/UX Design and Web Programming)
 
 Repo lưu toàn bộ bài tập thực hành HTML / CSS / JavaScript, mỗi bài một thư mục
